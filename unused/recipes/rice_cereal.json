@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    " M ",
+    " B "
+  ],
+  "key": {
+    "R": {
+      "type": "forge:ore_dict",
+      "ore": "cropRice"
+    },
+    "M": {
+      "item": "minecraft:milk_bucket"
+    },
+    "B": {
+      "item": "minecraft:bowl"
+    }
+  },
+  "result": {
+    "item": "xlfoodmod:rice_cereal"
+  }
+}

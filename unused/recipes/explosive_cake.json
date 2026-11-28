@@ -1,0 +1,26 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"MMM",
+		"STS",
+		"WWW"
+	],
+	"key": {
+		"M": {
+			"item": "minecraft:milk_bucket"
+		},
+        "S": {
+			"item": "minecraft:sugar"
+		},
+        "T": {
+			"item": "minecraft:tnt"
+		},
+        "W": {
+			"type": "forge:ore_dict",
+         	"ore": "cropWheat"
+		}
+	},
+	"result": {
+		"item": "xlfoodmod:explosive_cake"
+	}
+}
