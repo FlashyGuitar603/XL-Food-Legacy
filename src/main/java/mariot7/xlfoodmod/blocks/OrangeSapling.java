@@ -36,6 +36,12 @@ public class OrangeSapling extends BlockCrops {
         setRegistryName(name);
     }
 
+    @Override
+    public int getMaxAge()
+    {
+        return 3;
+    }
+
     public Item getSeed() {
         return new ItemStack(Item.getItemFromBlock(this)).getItem();
     }
