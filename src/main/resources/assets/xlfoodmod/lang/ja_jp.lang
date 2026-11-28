@@ -181,11 +181,6 @@ superenergydrink8.tooltip=%1$s攻撃力上昇 III (3:00)%2$s
 
 xlfoodmod.config.title=XL Food Mod Config
 
-xlfoodmod.general.rightclickharvesting=Right Click Harvesting Settings
-xlfoodmod.general.rightclickharvesting.tooltip=Edit Right Click Harvesting Settings
-xlfoodmod.general.rightclickharvesting.rightclickharvest=Right Click Harvesting
-xlfoodmod.general.rightclickharvesting.rightclickharvest.tooltip=Enable right click harvesting
-
 xlfoodmod.general.rocksaltgeneration=Rock Salt Generation Settings
 xlfoodmod.general.rocksaltgeneration.tooltip=Edit Rock Salt Generation Settings
 xlfoodmod.general.rocksaltgeneration.rockgen=Rock Salt generation

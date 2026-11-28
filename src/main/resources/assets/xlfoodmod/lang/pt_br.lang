@@ -181,11 +181,6 @@ superenergydrink8.tooltip=%1$sForça III (3:00)%2$s
 
 xlfoodmod.config.title=Configurações do XL Food Mod
 
-xlfoodmod.general.rightclickharvesting=Configurações de Botão Direito para Colher
-xlfoodmod.general.rightclickharvesting.tooltip=Editar Configurações de Botão Direito para Colher
-xlfoodmod.general.rightclickharvesting.rightclickharvest=Botão Direito para Colher
-xlfoodmod.general.rightclickharvesting.rightclickharvest.tooltip=Ativar botão direito para colher
-
 xlfoodmod.general.rocksaltgeneration=Configurações de Geração de Pedra de Sal
 xlfoodmod.general.rocksaltgeneration.tooltip=Editar Configurações de Geração de Pedra de Sal
 xlfoodmod.general.rocksaltgeneration.rockgen=Geração de Pedra de Sal

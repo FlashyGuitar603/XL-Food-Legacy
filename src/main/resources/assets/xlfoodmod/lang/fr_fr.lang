@@ -181,11 +181,6 @@ superenergydrink8.tooltip=%1$sForce III (3:00)%2$s
 
 xlfoodmod.config.title=Configuration du mod XL Food
 
-xlfoodmod.general.rightclickharvesting=Paramètres du clic droit pour récolter
-xlfoodmod.general.rightclickharvesting.tooltip=Modifier les paramètres du clic droit pour récolter
-xlfoodmod.general.rightclickharvesting.rightclickharvest=Clic droit pour récolter
-xlfoodmod.general.rightclickharvesting.rightclickharvest.tooltip=Activer le clic droit pour récolter
-
 xlfoodmod.general.rocksaltgeneration=Paramètres de la génération de la roche de sel
 xlfoodmod.general.rocksaltgeneration.tooltip=Modifier les paramètres de la génération de la roche de sel
 xlfoodmod.general.rocksaltgeneration.rockgen=Génération de la roche de sel
