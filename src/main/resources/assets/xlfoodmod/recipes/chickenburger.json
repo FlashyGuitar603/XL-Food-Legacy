@@ -1,14 +1,11 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"pattern": [
-		" T ",
+		"   ",
 		"HCL",
 		" B "
 	],
 	"key": {
-		"T": {
-			"item": "xlfoodmod:top_bun"
-		},
 		"H": {
 			"item": "xlfoodmod:hot_sauce"
 		},
@@ -20,7 +17,7 @@
             "ore": "cropLettuce"
 		},
 	    "B": {
-			"item": "xlfoodmod:bottom_bun"
+			"item": "xlfoodmod:burger_buns"
 		}
 	},
 	"result": {

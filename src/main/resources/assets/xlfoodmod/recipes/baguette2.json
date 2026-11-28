@@ -11,7 +11,7 @@
             "ore": "cropWheat"
 		},
 		"D": {
-			"item": "xlfoodmod:cooked_dough"
+			"item": "xlfoodmod:dough"
 		}
 	},
 	"result": {

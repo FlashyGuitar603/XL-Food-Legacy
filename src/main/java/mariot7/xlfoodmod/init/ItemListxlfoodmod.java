@@ -5,7 +5,6 @@ import net.minecraft.init.Blocks;
 import net.minecraft.item.Item;
 import net.minecraftforge.oredict.OreDictionary;
 import net.minecraftforge.registries.IForgeRegistry;
-import scala.xml.PrettyPrinter;
 
 public class ItemListxlfoodmod {
 	
@@ -31,11 +30,10 @@ public class ItemListxlfoodmod {
 	//other foods
 	public static ItemFoodxlfoodmod salt = new ItemFoodxlfoodmod("salt", 0, 0.2F, false);
 	public static ItemFoodxlfoodmod dough = new ItemFoodxlfoodmod("dough", 1, 0.6F, false);
-	public static ItemFoodxlfoodmod cooked_dough = new ItemFoodxlfoodmod("cooked_dough", 2, 1.2F, false);
-	public static ItemFoodxlfoodmod crouton = new ItemFoodxlfoodmod("crouton", 1, 1.2F, false);
+	public static ItemFoodxlfoodmod crouton = new ItemFoodxlfoodmod("crouton", 2, 1.2F, false);
 	public static ItemFoodxlfoodmod butter = new ItemFoodxlfoodmod("butter", 1, 0.6F, false);
 	public static ItemFoodxlfoodmod cheese = new ItemFoodxlfoodmod("cheese", 1, 0.6F, false);
-	public static ItemFoodxlfoodmod cheese_puff = new ItemFoodxlfoodmod("cheese_puff", 1, 0.6F, false);
+	public static ItemFoodxlfoodmod cheese_puff = new ItemFoodxlfoodmod("cheese_puff", 2, 0.6F, false);
 	public static ItemFoodxlfoodmod chips = new ItemFoodxlfoodmod("chips", 1, 0.6F, false);					
 	public static ItemFoodxlfoodmod salty_chips = new ItemFoodxlfoodmod("salty_chips", 1, 1.2F, false);
 	public static ItemFoodxlfoodmod spicy_chips = new ItemFoodxlfoodmod("spicy_chips", 1, 1.2F, false);
@@ -46,18 +44,18 @@ public class ItemListxlfoodmod {
 	public static ItemFoodxlfoodmod rice_bread = new ItemFoodxlfoodmod("rice_bread", 5, 0.6F, false);
 	public static ItemFoodxlfoodmod baguette = new ItemFoodxlfoodmod("baguette", 5, 0.6F, false);
 	public static ItemFoodxlfoodmod fried_egg = new ItemFoodxlfoodmod("fried_egg", 3, 0.6F, false);
-	public static ItemFoodxlfoodmod pancake = new ItemFoodxlfoodmod("pancake", 5, 0.6F, false);
+	public static ItemFoodxlfoodmod pancake = new ItemFoodxlfoodmod("pancake", 7, 0.6F, false);
 	public static ItemFoodxlfoodmod waffle = new ItemFoodxlfoodmod("waffle", 5, 0.6F, false);
 	public static Bowl macaroni_and_cheese = new Bowl("macaroni_and_cheese", 9, 0.6F, false);
 	//traditional food
 	public static Bowl spaghetti = new Bowl("spaghetti", 9, 0.6F, false);
-	public static ItemFoodxlfoodmod enchilada = new ItemFoodxlfoodmod("enchilada", 9, 0.6F, false);
-	public static ItemFoodxlfoodmod lasagne = new ItemFoodxlfoodmod("lasagne", 12, 0.6F, false);
+	public static ItemFoodxlfoodmod enchilada = new ItemFoodxlfoodmod("enchilada", 16, 0.6F, false);
+	public static ItemFoodxlfoodmod lasagne = new ItemFoodxlfoodmod("lasagne", 17, 0.6F, false);
 	public static ItemFoodxlfoodmod jambon_beurre = new ItemFoodxlfoodmod("jambon_beurre", 15, 0.4F, false);
     //meat
 	public static ItemFoodxlfoodmod flesh = new ItemFoodxlfoodmod("flesh", 4, 0.2F, true);
 	public static ItemFoodxlfoodmod ham = new ItemFoodxlfoodmod("ham", 4, 0.6F, true);
-	public static ItemFoodxlfoodmod sausage = new ItemFoodxlfoodmod("sausage", 3, 1.2F, true);
+	public static ItemFoodxlfoodmod sausage = new ItemFoodxlfoodmod("sausage", 8, 1.2F, true);
 	public static ItemFoodxlfoodmod bacon = new ItemFoodxlfoodmod("bacon", 3, 1.2F, true);
 	public static ItemFoodxlfoodmod beef_jerky = new ItemFoodxlfoodmod("beef_jerky", 3, 0.6F, true);
 	public static ItemFoodxlfoodmod ground_beef = new ItemFoodxlfoodmod("ground_beef", 4, 1.2F, true);
@@ -66,8 +64,7 @@ public class ItemListxlfoodmod {
 	public static ItemFoodxlfoodmod spicy_chicken_wing = new ItemFoodxlfoodmod("spicy_chicken_wing", 4, 1.4F, true);
 	public static BucketOfFriedChicken bucket_of_fried_chicken = new BucketOfFriedChicken("bucket_of_fried_chicken", 6, 0.6F, true);
     //fast food
-	public static ItemFoodxlfoodmod top_bun = new ItemFoodxlfoodmod("top_bun", 4, 0.6F, false);
-	public static ItemFoodxlfoodmod bottom_bun = new ItemFoodxlfoodmod("bottom_bun", 4, 0.6F, false);
+	public static ItemFoodxlfoodmod burger_buns = new ItemFoodxlfoodmod("burger_buns", 3, 0.6F, false);
 	public static ItemFoodxlfoodmod hamburger = new ItemFoodxlfoodmod("hamburger", 9, 0.6F, false);
 	public static ItemFoodxlfoodmod chickenburger = new ItemFoodxlfoodmod("chickenburger", 9, 0.6F, false);
 	public static ItemFoodxlfoodmod cheeseburger = new ItemFoodxlfoodmod("cheeseburger", 10, 0.6F, false);
@@ -207,8 +204,7 @@ public class ItemListxlfoodmod {
 		OreDictionary.registerOre("itemSalt", salt);
 		OreDictionary.registerOre("dustSalt", salt);
 		registry.registerAll(dough);
-		registry.registerAll(cooked_dough);
-		OreDictionary.registerOre("foodDough", cooked_dough);
+		OreDictionary.registerOre("foodDough", dough);
 		registry.registerAll(crouton);
 		registry.registerAll(butter);
 		OreDictionary.registerOre("foodButter", butter);
@@ -250,8 +246,7 @@ public class ItemListxlfoodmod {
 		registry.registerAll(spicy_chicken_wing);
 		registry.registerAll(bucket_of_fried_chicken);
 		//fast food
-		registry.registerAll(top_bun);
-		registry.registerAll(bottom_bun);
+		registry.registerAll(burger_buns);
 		registry.registerAll(hamburger);
 		registry.registerAll(chickenburger);
 		registry.registerAll(cheeseburger);
@@ -374,7 +369,6 @@ public class ItemListxlfoodmod {
 		//other foods
 		salt.registerItemModel();
 		dough.registerItemModel();
-		cooked_dough.registerItemModel();
 		crouton.registerItemModel();
 		butter.registerItemModel();
 		cheese.registerItemModel();
@@ -409,8 +403,7 @@ public class ItemListxlfoodmod {
 		spicy_chicken_wing.registerItemModel();
 		bucket_of_fried_chicken.registerItemModel();
 		//fast food
-		top_bun.registerItemModel();
-		bottom_bun.registerItemModel();
+		burger_buns.registerItemModel();
 		hamburger.registerItemModel();
 		chickenburger.registerItemModel();
 		cheeseburger.registerItemModel();

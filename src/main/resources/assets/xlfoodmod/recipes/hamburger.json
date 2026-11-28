@@ -1,14 +1,11 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"pattern": [
-		" T ",
+		"   ",
 		"OGP",
 		" B "
 	],
 	"key": {
-		"T": {
-			"item": "xlfoodmod:top_bun"
-		},
 		"O": {
 			"type": "forge:ore_dict",
             "ore": "cropTomato"
@@ -22,7 +19,7 @@
             "ore": "cropCucumber"
 		},
 	    "B": {
-			"item": "xlfoodmod:bottom_bun"
+			"item": "xlfoodmod:burger_buns"
 		}
 	},
 	"result": {

@@ -15,6 +15,11 @@ import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 @Config.LangKey("xlfoodmod.config.title")
 public class Configurationxlfoodmod {
 
+	public static class SquidDrops {
+		@Config.Comment("Enable extra squid drops")
+		public static boolean squiddrops = true;
+	}
+
 	@Config.Comment("Rock Salt Generation Settings")
     public static RockSaltGeneration rocksaltgeneration = new RockSaltGeneration();
 	
