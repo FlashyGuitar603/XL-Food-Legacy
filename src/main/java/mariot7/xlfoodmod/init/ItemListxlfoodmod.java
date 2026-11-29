@@ -141,7 +141,7 @@ public class ItemListxlfoodmod {
 	public static ItemFoodxlfoodmod strawberry_pie = new ItemFoodxlfoodmod("strawberry_pie", 2, 0.6F, false);
     //syrup, cream etc.
 	public static SauceBottle tomato_sauce = new SauceBottle("tomato_sauce");
-	public static SauceBottle hot_sauce = new SauceBottle("hot_sauce");
+	public static HotSauce hot_sauce = new HotSauce("hot_sauce");
 	public static SauceBottle chocolate_syrup = new SauceBottle("chocolate_syrup");
 	public static SauceBottle vanilla_extract = new SauceBottle("vanilla_extract");
 	public static SauceBottle vanilla_cream = new SauceBottle("vanilla_cream");
