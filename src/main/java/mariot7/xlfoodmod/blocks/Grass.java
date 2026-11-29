@@ -59,7 +59,7 @@ public class Grass extends BlockBush {
 	public ArrayList getDrops(IBlockAccess world, BlockPos pos, IBlockState blockstate, int fortune) {
 	    ArrayList drops = new ArrayList();
 		if (RANDOM.nextFloat() < Configurationxlfoodmod.grassgeneration.orangesaplingchance) {
-			drops.add(new ItemStack(Item.getItemFromBlock(BlockListxlfoodmod.orange_sapling)).getItem());
+			drops.add(new ItemStack(Item.getItemFromBlock(BlockListxlfoodmod.orange_sapling)));
 		}
 	    if (RANDOM.nextFloat() < Configurationxlfoodmod.grassgeneration.ricechance) {
 	    	drops.add(new ItemStack(ItemListxlfoodmod.rice));
