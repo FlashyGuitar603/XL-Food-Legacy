@@ -43,15 +43,15 @@ public class ItemListxlfoodmod {
 	public static ItemFoodxlfoodmod rice_bread = new ItemFoodxlfoodmod("rice_bread", 5, 0.6F, false);
 	public static ItemFoodxlfoodmod baguette = new ItemFoodxlfoodmod("baguette", 5, 0.6F, false);
 	public static ItemFoodxlfoodmod fried_egg = new ItemFoodxlfoodmod("fried_egg", 3, 0.6F, false);
-	public static ItemFoodxlfoodmod pancake = new ItemFoodxlfoodmod("pancake", 7, 0.6F, false);
+	public static ItemFoodxlfoodmod pancake = new ItemFoodxlfoodmod("pancake", 5, 0.6F, false);
 	public static ItemFoodxlfoodmod waffle = new ItemFoodxlfoodmod("waffle", 5, 0.6F, false);
 	public static Bowl macaroni_and_cheese = new Bowl("macaroni_and_cheese", 9, 0.6F, false);
 	public static Bowl rice_cereal = new Bowl("rice_cereal", 6, 0.6F, false);
 	//traditional food
 	public static Bowl spaghetti = new Bowl("spaghetti", 9, 0.6F, false);
 	public static ItemFoodxlfoodmod enchilada = new ItemFoodxlfoodmod("enchilada", 16, 0.6F, false);
-	public static ItemFoodxlfoodmod lasagne = new ItemFoodxlfoodmod("lasagne", 17, 0.6F, false);
-	public static ItemFoodxlfoodmod jambon_beurre = new ItemFoodxlfoodmod("jambon_beurre", 15, 0.4F, false);
+	public static ItemFoodxlfoodmod lasagne = new ItemFoodxlfoodmod("lasagne", 9, 0.6F, false);
+	public static ItemFoodxlfoodmod jambon_beurre = new ItemFoodxlfoodmod("jambon_beurre", 12, 0.4F, false);
     //meat
 	public static ItemFoodxlfoodmod flesh = new ItemFoodxlfoodmod("flesh", 4, 0.2F, true);
 	public static ItemFoodxlfoodmod ham = new ItemFoodxlfoodmod("ham", 4, 0.6F, true);
