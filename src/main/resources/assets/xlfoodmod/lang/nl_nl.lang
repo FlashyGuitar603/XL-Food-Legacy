@@ -155,6 +155,8 @@ item.strawberry_slushie.name=Strawberry Slushie
 tile.orange_sapling.name=Orange Sapling
 item.orange.name=Orange
 item.jaffa.name=Jaffa
+item.calamari_raw.name=Raw Calamari
+item.calamari_cooked.name=Fried Calamari
 
 jaffa.tooltip=You feel an uncontrollable urge to automate these
 juice.tooltip=%1$sSnelheid (0:30)%2$s
