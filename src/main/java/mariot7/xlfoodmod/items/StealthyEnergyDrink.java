@@ -19,9 +19,9 @@ import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 public class StealthyEnergyDrink extends ItemFood {
-	
+
 	protected String name;
-	
+
 	public StealthyEnergyDrink(String name, int amount, float saturation, boolean isWolfFood) {
 		super(amount, saturation, isWolfFood);
 		this.setAlwaysEdible();
@@ -31,11 +31,7 @@ public class StealthyEnergyDrink extends ItemFood {
 		setUnlocalizedName(name);
 		setRegistryName(name);
 	}
-	
-	public StealthyEnergyDrink(int amount, float saturation, boolean isWolfFood) {
-        super(amount, saturation, isWolfFood);
-    }
-	
+
 	public void registerItemModel() {
 		Main.proxy.registerItemRenderer(this, 0, name);
 	}
@@ -46,18 +42,16 @@ public class StealthyEnergyDrink extends ItemFood {
 		player.addPotionEffect(new PotionEffect(MobEffects.INVISIBILITY, 2400, 0));
 		player.inventory.addItemStackToInventory(new ItemStack(ItemListxlfoodmod.empty_can));
 	}
-	
+
 	@SideOnly(Side.CLIENT)
     public void addInformation(ItemStack stack, World worldIn, List<String> tooltip, ITooltipFlag flagIn) {
 		tooltip.add(I18n.format("stealthyenergydrink.tooltip", TextFormatting.BLUE, TextFormatting.RESET));
 		tooltip.add(I18n.format("stealthyenergydrink2.tooltip", TextFormatting.BLUE, TextFormatting.RESET));
 		tooltip.add(I18n.format("stealthyenergydrink3.tooltip", TextFormatting.BLUE, TextFormatting.RESET));
 	}
-	
+
 	@Override
 	public EnumAction getItemUseAction(ItemStack stack) {
 		return EnumAction.DRINK;
 	}
-
-	
 }

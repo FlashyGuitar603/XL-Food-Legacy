@@ -19,9 +19,9 @@ import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 public class SuperEnergyDrink extends ItemFood {
-	
+
 	protected String name;
-	
+
 	public SuperEnergyDrink(String name, int amount, float saturation, boolean isWolfFood) {
 		super(amount, saturation, isWolfFood);
 		this.setAlwaysEdible();
@@ -31,15 +31,11 @@ public class SuperEnergyDrink extends ItemFood {
 		setUnlocalizedName(name);
 		setRegistryName(name);
 	}
-	
-	public SuperEnergyDrink(int amount, float saturation, boolean isWolfFood) {
-        super(amount, saturation, isWolfFood);
-    }
-	
+
 	public void registerItemModel() {
 		Main.proxy.registerItemRenderer(this, 0, name);
 	}
-	
+
     protected void onFoodEaten(ItemStack itemstack, World world, EntityPlayer player) {
     	player.addPotionEffect(new PotionEffect(MobEffects.NIGHT_VISION, 3600, 2));
 		player.addPotionEffect(new PotionEffect(MobEffects.SPEED, 3600, 0));
@@ -51,7 +47,7 @@ public class SuperEnergyDrink extends ItemFood {
 		player.addPotionEffect(new PotionEffect(MobEffects.INVISIBILITY, 3600, 2));
 		player.inventory.addItemStackToInventory(new ItemStack(ItemListxlfoodmod.empty_can));
 	}
-	
+
     @SideOnly(Side.CLIENT)
     public void addInformation(ItemStack stack, World worldIn, List<String> tooltip, ITooltipFlag flagIn) {
 		tooltip.add(I18n.format("superenergydrink.tooltip", TextFormatting.BLUE, TextFormatting.RESET));
@@ -63,11 +59,9 @@ public class SuperEnergyDrink extends ItemFood {
 		tooltip.add(I18n.format("superenergydrink7.tooltip", TextFormatting.BLUE, TextFormatting.RESET));
 		tooltip.add(I18n.format("superenergydrink8.tooltip", TextFormatting.BLUE, TextFormatting.RESET));
 	}
-	
+
 	@Override
 	public EnumAction getItemUseAction(ItemStack stack) {
 		return EnumAction.DRINK;
 	}
-	
-
 }

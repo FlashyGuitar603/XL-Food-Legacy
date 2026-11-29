@@ -19,9 +19,9 @@ import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 public class Beer extends ItemFood {
-	
+
 	protected String name;
-	
+
 	public Beer(String name, int amount, float saturation, boolean isWolfFood) {
 		super(amount, saturation, isWolfFood);
 		this.setAlwaysEdible();
@@ -31,11 +31,7 @@ public class Beer extends ItemFood {
 		setUnlocalizedName(name);
 		setRegistryName(name);
 	}
-	
-	public Beer(int amount, float saturation, boolean isWolfFood) {
-        super(amount, saturation, isWolfFood);
-    }
-	
+
 	public void registerItemModel() {
 		Main.proxy.registerItemRenderer(this, 0, name);
 	}
@@ -44,16 +40,14 @@ public class Beer extends ItemFood {
 		player.addPotionEffect(new PotionEffect(MobEffects.NAUSEA, 100, 1));
 		player.inventory.addItemStackToInventory(new ItemStack(ItemListxlfoodmod.glass_mug));
 	}
-	
+
 	@SideOnly(Side.CLIENT)
 	public void addInformation(ItemStack stack, World worldIn, List<String> tooltip, ITooltipFlag flagIn) {
 		tooltip.add(I18n.format("beer.tooltip", TextFormatting.RED, TextFormatting.RESET));
     }
-	
+
 	@Override
 	public EnumAction getItemUseAction(ItemStack stack) {
 		return EnumAction.DRINK;
 	}
-    
-
 }

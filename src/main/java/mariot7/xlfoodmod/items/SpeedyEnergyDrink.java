@@ -19,9 +19,9 @@ import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 public class SpeedyEnergyDrink extends ItemFood {
-	
+
 	protected String name;
-	
+
 	public SpeedyEnergyDrink(String name, int amount, float saturation, boolean isWolfFood) {
 		super(amount, saturation, isWolfFood);
 		this.setAlwaysEdible();
@@ -31,31 +31,25 @@ public class SpeedyEnergyDrink extends ItemFood {
 		setUnlocalizedName(name);
 		setRegistryName(name);
 	}
-	
-	public SpeedyEnergyDrink(int amount, float saturation, boolean isWolfFood) {
-        super(amount, saturation, isWolfFood);
-    }
-	
+
 	public void registerItemModel() {
 		Main.proxy.registerItemRenderer(this, 0, name);
 	}
-	
+
 	protected void onFoodEaten(ItemStack itemstack, World world, EntityPlayer player) {
 		player.addPotionEffect(new PotionEffect(MobEffects.SPEED, 500, 0));
 		player.addPotionEffect(new PotionEffect(MobEffects.HASTE, 500, 2));
 		player.inventory.addItemStackToInventory(new ItemStack(ItemListxlfoodmod.empty_can));
 	}
-	
+
 	@SideOnly(Side.CLIENT)
     public void addInformation(ItemStack stack, World worldIn, List<String> tooltip, ITooltipFlag flagIn) {
 		tooltip.add(I18n.format("speedyenergydrink.tooltip", TextFormatting.BLUE, TextFormatting.RESET));
 		tooltip.add(I18n.format("speedyenergydrink2.tooltip", TextFormatting.BLUE, TextFormatting.RESET));
 	}
-	
+
 	@Override
 	public EnumAction getItemUseAction(ItemStack stack) {
 		return EnumAction.DRINK;
 	}
-
-
 }

@@ -19,9 +19,9 @@ import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 public class HealthyEnergyDrink extends ItemFood {
-	
+
 	protected String name;
-	
+
 	public HealthyEnergyDrink(String name, int amount, float saturation, boolean isWolfFood) {
 		super(amount, saturation, isWolfFood);
 		this.setAlwaysEdible();
@@ -31,11 +31,7 @@ public class HealthyEnergyDrink extends ItemFood {
 		setUnlocalizedName(name);
 		setRegistryName(name);
 	}
-	
-	public HealthyEnergyDrink(int amount, float saturation, boolean isWolfFood) {
-        super(amount, saturation, isWolfFood);
-    }
-	
+
 	public void registerItemModel() {
 		Main.proxy.registerItemRenderer(this, 0, name);
 	}
@@ -44,16 +40,14 @@ public class HealthyEnergyDrink extends ItemFood {
 		player.addPotionEffect(new PotionEffect(MobEffects.REGENERATION, 600, 0));
 		player.inventory.addItemStackToInventory(new ItemStack(ItemListxlfoodmod.empty_can));
 	}
-	
+
 	@SideOnly(Side.CLIENT)
     public void addInformation(ItemStack stack, World worldIn, List<String> tooltip, ITooltipFlag flagIn) {
 		tooltip.add(I18n.format("healthyenergydrink.tooltip", TextFormatting.BLUE, TextFormatting.RESET));
 	}
-	
+
 	@Override
 	public EnumAction getItemUseAction(ItemStack stack) {
 		return EnumAction.DRINK;
 	}
-
-
 }
