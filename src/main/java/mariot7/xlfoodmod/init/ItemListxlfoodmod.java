@@ -15,7 +15,6 @@ public class ItemListxlfoodmod {
 	public static ItemSeedsxlfoodmod pepper_seeds = new ItemSeedsxlfoodmod(BlockListxlfoodmod.pepper_plant, Blocks.FARMLAND, "pepper_seeds");
 	public static ItemFoodxlfoodmod pepper = new ItemFoodxlfoodmod("pepper", 1, 0.6F, false);
 	public static ItemSeedsxlfoodmod corn_seeds = new ItemSeedsxlfoodmod(BlockListxlfoodmod.corn_plant, Blocks.FARMLAND, "corn_seeds");
-	public static ItemFoodxlfoodmod raw_corn = new ItemFoodxlfoodmod("raw_corn", 1, 0.6F, false);
 	public static ItemFoodxlfoodmod corn = new ItemFoodxlfoodmod("corn", 1, 0.6F, false);
 	public static ItemSeedsxlfoodmod cucumber_seeds = new ItemSeedsxlfoodmod(BlockListxlfoodmod.cucumber_plant, Blocks.FARMLAND, "cucumber_seeds");
 	public static ItemFoodxlfoodmod cucumber = new ItemFoodxlfoodmod("cucumber", 1, 0.6F, false);
@@ -28,7 +27,7 @@ public class ItemListxlfoodmod {
 	public static ItemFoodxlfoodmod strawberry = new ItemFoodxlfoodmod("strawberry", 1, 0.6F, false);
 	public static ItemFoodxlfoodmod orange = new ItemFoodxlfoodmod("orange", 1, 0.6F, false);
 	//other foods
-	public static ItemFoodxlfoodmod salt = new ItemFoodxlfoodmod("salt", 0, 0.2F, false);
+	public static ItemFoodxlfoodmod salt = new ItemFoodxlfoodmod("salt", -2, 0.2F, false);
 	public static ItemFoodxlfoodmod dough = new ItemFoodxlfoodmod("dough", 1, 0.6F, false);
 	public static ItemFoodxlfoodmod crouton = new ItemFoodxlfoodmod("crouton", 2, 1.2F, false);
 	public static ItemFoodxlfoodmod butter = new ItemFoodxlfoodmod("butter", 1, 0.6F, false);
@@ -178,7 +177,6 @@ public class ItemListxlfoodmod {
 		OreDictionary.registerOre("cropPepper", pepper);
 		registry.registerAll(corn_seeds);
 		OreDictionary.registerOre("seedCorn", corn_seeds);
-		registry.registerAll(raw_corn);
 		registry.registerAll(corn);
 		OreDictionary.registerOre("cropCorn", corn);
 		registry.registerAll(cucumber_seeds);
@@ -360,7 +358,6 @@ public class ItemListxlfoodmod {
 		pepper_seeds.registerItemModel();
 		pepper.registerItemModel();
 		corn_seeds.registerItemModel();
-		raw_corn.registerItemModel();
 		corn.registerItemModel();
 		cucumber_seeds.registerItemModel();
 		cucumber.registerItemModel();

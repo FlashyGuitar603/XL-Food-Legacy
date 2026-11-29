@@ -12,43 +12,41 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 
 public class Corn extends BlockCrops {
-	
+
 	protected String name;
-	
+
 	public Corn(String name) {
 		this.name = name;
 		setUnlocalizedName(name);
 		setRegistryName(name);
 	}
-	
+
 	public Item getSeed() {
 		return ItemListxlfoodmod.corn_seeds;
 	}
-	
+
 	public Item getCrop() {
-		return ItemListxlfoodmod.raw_corn;
+		return ItemListxlfoodmod.corn;
 	}
-	
+
 	public void registerItemModel(Item itemBlock) {
 		Main.proxy.registerItemRenderer(itemBlock, 0, name);
 	}
-	
+
 	public Item createItemBlock() {
 		return new ItemBlock(this).setRegistryName(getRegistryName());
 	}
-	
+
 	@Override
 	protected boolean canSustainBush(IBlockState state)
     {
         return state.getBlock() instanceof BlockFarmland;
     }
-	
+
 	@Override
 	public boolean canBlockStay(World worldIn, BlockPos pos, IBlockState state)
     {
         IBlockState soil = worldIn.getBlockState(pos.down());
         return (worldIn.getLight(pos) >= 8 || worldIn.canSeeSky(pos)) && soil.getBlock().canSustainPlant(soil, worldIn, pos.down(), EnumFacing.UP, this);
     }
-	
-	
 }
