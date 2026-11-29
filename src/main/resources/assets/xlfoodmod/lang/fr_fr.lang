@@ -157,6 +157,7 @@ item.orange.name=Orange
 item.jaffa.name=Jaffa
 item.calamari_raw.name=Raw Calamari
 item.calamari_cooked.name=Fried Calamari
+item.rice_cereal.name=Crispy Rice Cereal
 
 jaffa.tooltip=You feel an uncontrollable urge to automate these
 juice.tooltip=%1$sRapidité (0:30)%2$s
