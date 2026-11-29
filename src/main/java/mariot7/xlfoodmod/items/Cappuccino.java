@@ -10,9 +10,9 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.world.World;
 
 public class Cappuccino extends ItemFood {
-	
+
 	protected String name;
-	
+
 	public Cappuccino(String name, int amount, float saturation, boolean isWolfFood) {
 		super(amount, saturation, isWolfFood);
 		this.setAlwaysEdible();
@@ -22,23 +22,17 @@ public class Cappuccino extends ItemFood {
 		setUnlocalizedName(name);
 		setRegistryName(name);
 	}
-	
-	public Cappuccino(int amount, float saturation, boolean isWolfFood) {
-        super(amount, saturation, isWolfFood);
-    }
-	
+
 	public void registerItemModel() {
 		Main.proxy.registerItemRenderer(this, 0, name);
 	}
-	
+
 	public void onFoodEaten(ItemStack stack, World world, EntityPlayer player) {
 		player.inventory.addItemStackToInventory(new ItemStack(ItemListxlfoodmod.coffee_cup));
 	}
-	
+
 	@Override
 	public EnumAction getItemUseAction(ItemStack stack) {
 		return EnumAction.DRINK;
 	}
-	
-
 }
