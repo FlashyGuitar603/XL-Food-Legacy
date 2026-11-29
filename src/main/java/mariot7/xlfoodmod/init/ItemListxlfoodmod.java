@@ -160,6 +160,9 @@ public class ItemListxlfoodmod {
 	public static Cappuccino cappuccino = new Cappuccino("cappuccino", 2, 0.2F, false);
 	public static Juice strawberry_juice = new Juice("strawberry_juice", 2, 0.2F, false);
 	public static Slushie strawberry_slushie = new Slushie("strawberry_slushie", 3, 0.4F, false);
+	public static CupGlass cup_glass = new CupGlass("cup_glass");
+	public static CupWater cup_water = new CupWater("cup_water", 0, 0.0F, false);
+	public static Shake shake = new Shake("shake", 9, 0.7F, false);
 
 	public static void register(IForgeRegistry<Item> registry) {
 		
@@ -346,6 +349,9 @@ public class ItemListxlfoodmod {
 		registry.registerAll(cappuccino);
 		registry.registerAll(strawberry_juice);
 		registry.registerAll(strawberry_slushie);
+		registry.registerAll(cup_glass);
+		registry.registerAll(cup_water);
+		registry.registerAll(shake);
 
 	}
 	
@@ -503,5 +509,8 @@ public class ItemListxlfoodmod {
 		cappuccino.registerItemModel();
 		strawberry_juice.registerItemModel();
 		strawberry_slushie.registerItemModel();
+		cup_glass.registerItemModel();
+		cup_water.registerItemModel();
+		shake.registerItemModel();
 	}
 }

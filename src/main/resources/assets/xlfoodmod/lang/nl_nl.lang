@@ -156,6 +156,9 @@ item.jaffa.name=Jaffa
 item.calamari_raw.name=Raw Calamari
 item.calamari_cooked.name=Fried Calamari
 item.rice_cereal.name=Crispy Rice Cereal
+item.cup_glass.name=Glass Cup
+item.cup_water.name=Water Cup
+item.shake.name=Ice Cream Shake
 
 jaffa.tooltip=You feel an uncontrollable urge to automate these
 juice.tooltip=%1$sSnelheid (0:30)%2$s

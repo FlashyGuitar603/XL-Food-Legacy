@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "xlfoodmod:chocolate_icecream_ball"
+    },
+    {
+      "item": "minecraft:snowball"
+    },
+    {
+      "__comment": "xlfoodmod:cup_water",
+      "item": "xlfoodmod:cup_glass"
+    }
+  ],
+  "result": {
+    "item": "xlfoodmod:shake",
+    "count": 1
+  }
+}
