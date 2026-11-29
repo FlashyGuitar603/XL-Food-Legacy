@@ -22,7 +22,7 @@ public class Smeltingxlfoodmod {
 		GameRegistry.addSmelting(ItemListxlfoodmod.tomato, new ItemStack(ItemListxlfoodmod.tomato_sauce), 0.35F);
 		GameRegistry.addSmelting(ItemListxlfoodmod.pepper, new ItemStack(ItemListxlfoodmod.hot_sauce), 0.35F);
 		GameRegistry.addSmelting(new ItemStack(Items.DYE, 1, 3), new ItemStack(ItemListxlfoodmod.chocolate_syrup), 0.35F);
-		//GameRegistry.addSmelting(ItemListxlfoodmod.raw_calamari, new ItemStack(ItemListxlfoodmod.cooked_calamari), 0.35F);
+		GameRegistry.addSmelting(ItemListxlfoodmod.calamari_raw, new ItemStack(ItemListxlfoodmod.calamari_cooked), 0.35F);
 
 		// Shoutout to sabre_penguin in the coalition discord for the help on this one.
 		if (OreDictionary.doesOreNameExist("cropSeaweed")){

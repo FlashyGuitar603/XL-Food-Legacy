@@ -63,6 +63,8 @@ public class ItemListxlfoodmod {
 	public static ItemFoodxlfoodmod cooked_chicken_wing = new ItemFoodxlfoodmod("cooked_chicken_wing", 4, 1.2F, true);
 	public static ItemFoodxlfoodmod spicy_chicken_wing = new ItemFoodxlfoodmod("spicy_chicken_wing", 4, 1.4F, true);
 	public static BucketOfFriedChicken bucket_of_fried_chicken = new BucketOfFriedChicken("bucket_of_fried_chicken", 6, 0.6F, true);
+	public static ItemFoodxlfoodmod calamari_raw = new ItemFoodxlfoodmod("calamari_raw", 4, 0.6F, true);
+	public static ItemFoodxlfoodmod calamari_cooked = new ItemFoodxlfoodmod("calamari_cooked", 8, 0.6F, true);
     //fast food
 	public static ItemFoodxlfoodmod burger_buns = new ItemFoodxlfoodmod("burger_buns", 3, 0.6F, false);
 	public static ItemFoodxlfoodmod hamburger = new ItemFoodxlfoodmod("hamburger", 9, 0.6F, false);
@@ -245,6 +247,8 @@ public class ItemListxlfoodmod {
 		registry.registerAll(cooked_chicken_wing);
 		registry.registerAll(spicy_chicken_wing);
 		registry.registerAll(bucket_of_fried_chicken);
+		registry.registerAll(calamari_raw);
+		registry.registerAll(calamari_cooked);
 		//fast food
 		registry.registerAll(burger_buns);
 		registry.registerAll(hamburger);
@@ -402,6 +406,8 @@ public class ItemListxlfoodmod {
 		cooked_chicken_wing.registerItemModel();
 		spicy_chicken_wing.registerItemModel();
 		bucket_of_fried_chicken.registerItemModel();
+		calamari_raw.registerItemModel();
+		calamari_cooked.registerItemModel();
 		//fast food
 		burger_buns.registerItemModel();
 		hamburger.registerItemModel();
