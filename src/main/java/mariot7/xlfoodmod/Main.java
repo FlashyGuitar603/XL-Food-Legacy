@@ -3,6 +3,7 @@ package mariot7.xlfoodmod;
 import mariot7.xlfoodmod.config.Configurationxlfoodmod;
 import mariot7.xlfoodmod.init.BlockListxlfoodmod;
 import mariot7.xlfoodmod.init.ItemListxlfoodmod;
+import mariot7.xlfoodmod.init.Plugins;
 import mariot7.xlfoodmod.proxy.CommonProxy;
 import mariot7.xlfoodmod.world.WorldGeneratorRockSaltxlfoodmod;
 import mariot7.xlfoodmod.world.WorldGeneratorVanillaFlowerxlfoodmod;
@@ -24,7 +25,7 @@ import net.minecraftforge.fml.common.registry.GameRegistry;
 
 @Mod(modid = Reference.MOD_ID, name = Reference.MOD_NAME, version = Reference.VERSION, updateJSON = Reference.updateJSON)
 public class Main {
-	
+
 	@SidedProxy(clientSide = Reference.CLIENT_PROXY_CLASS, serverSide = Reference.SERVER_PROXY_CLASS)
 	public static CommonProxy proxy;
 	public static Configuration config;
@@ -32,10 +33,10 @@ public class Main {
 
 	@Mod.Instance(Reference.MOD_ID)
 	public static Main instance;
-	
+
 	@Mod.EventBusSubscriber
 	public static class RegistrationHandler {
-		
+
 		@SubscribeEvent
 		public static void registerBlocks(RegistryEvent.Register<Block> event) {
 			BlockListxlfoodmod.register(event.getRegistry());
@@ -46,15 +47,14 @@ public class Main {
 			BlockListxlfoodmod.registerItemBlocks(event.getRegistry());
 			ItemListxlfoodmod.register(event.getRegistry());
 		}
-		
+
 		@SubscribeEvent
 		public static void registerModels(ModelRegistryEvent event) {
 			BlockListxlfoodmod.registerModels();
 			ItemListxlfoodmod.registerModels();
 		}
-		
 	}
-	
+
 	@EventHandler
     public void preInit(FMLPreInitializationEvent preEvent)
     {
@@ -69,20 +69,21 @@ public class Main {
 		if(Configurationxlfoodmod.vanillaflowergeneration.flowergen) {
 			GameRegistry.registerWorldGenerator(new WorldGeneratorVanillaFlowerxlfoodmod(), 1);
 		}
+		Plugins.preInit();
 	}
-    
+
 	@EventHandler
     public void init(FMLInitializationEvent event)
     {
 		this.proxy.init(event);
 		FMLCommonHandler.instance().bus().register(instance);
+		Plugins.init();
     }
-    
+
 	@EventHandler
     public void postInit(FMLPostInitializationEvent postEvent)
     {
 		this.proxy.postInit(postEvent);
+		Plugins.postInit();
     }
-	
-	
 }

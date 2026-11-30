@@ -20,6 +20,11 @@ public class Configurationxlfoodmod {
 		public static boolean squiddrops = true;
 	}
 
+	public static class enableThermalPlugin {
+		@Config.Comment("Enable extra squid drops")
+		public static boolean thermalPlugin = true;
+	}
+
 	@Config.Comment("Rock Salt Generation Settings")
     public static RockSaltGeneration rocksaltgeneration = new RockSaltGeneration();
 	
