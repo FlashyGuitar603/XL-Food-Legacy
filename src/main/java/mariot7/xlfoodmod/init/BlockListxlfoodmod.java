@@ -77,14 +77,6 @@ public class BlockListxlfoodmod {
 		rock_salt.registerItemModel(Item.getItemFromBlock(rock_salt));
 		grass.registerItemModel(Item.getItemFromBlock(grass));
 		vanilla_flower.registerItemModel(Item.getItemFromBlock(vanilla_flower));
-		rice_plant.registerItemModel(Item.getItemFromBlock(rice_plant));
-		pepper_plant.registerItemModel(Item.getItemFromBlock(pepper_plant));
-		corn_plant.registerItemModel(Item.getItemFromBlock(corn_plant));
-		cucumber_plant.registerItemModel(Item.getItemFromBlock(cucumber_plant));
-		lettuce_plant.registerItemModel(Item.getItemFromBlock(lettuce_plant));
-		onion_plant.registerItemModel(Item.getItemFromBlock(onion_plant));
-		tomato_plant.registerItemModel(Item.getItemFromBlock(tomato_plant));
-		strawberry_plant.registerItemModel(Item.getItemFromBlock(strawberry_plant));
 		chocolate_cake.registerItemModel(Item.getItemFromBlock(chocolate_cake));
 		oreo_cake.registerItemModel(Item.getItemFromBlock(oreo_cake));
 		cheese_cake.registerItemModel(Item.getItemFromBlock(cheese_cake));
