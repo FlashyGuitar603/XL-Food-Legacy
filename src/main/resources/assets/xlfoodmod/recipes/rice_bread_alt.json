@@ -1,0 +1,19 @@
+{
+	"type": "forge:ore_shaped",
+	"pattern": [
+		"FR"
+	],
+	"key": {
+		"F": {
+			"type": "forge:ore_dict",
+         	"ore": "foodFlour"
+		},
+		"R": {	
+            "type": "forge:ore_dict",
+			"ore": "cropRice"
+		}
+	},
+	"result": {
+		"item": "xlfoodmod:rice_bread"
+	}
+}

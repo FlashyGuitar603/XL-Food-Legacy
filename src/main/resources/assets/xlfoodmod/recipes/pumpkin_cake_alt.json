@@ -1,0 +1,26 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"MMM",
+		"SPS",
+		" F "
+	],
+	"key": {
+		"M": {
+			"item": "minecraft:milk_bucket"
+		},
+        "S": {
+			"item": "minecraft:sugar"
+		},
+        "P": {
+			"item": "minecraft:pumpkin"
+		},
+        "F": {
+			"type": "forge:ore_dict",
+         	"ore": "foodFlour"
+		}
+	},
+	"result": {
+		"item": "xlfoodmod:pumpkin_cake"
+	}
+}

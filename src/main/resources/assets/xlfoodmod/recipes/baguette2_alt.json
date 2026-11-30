@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		" D ",
+		"F  "
+	],
+	"key": {
+		"F": {
+			"type": "forge:ore_dict",
+            "ore": "foodFlour"
+		},
+		"D": {
+			"item": "xlfoodmod:dough"
+		}
+	},
+	"result": {
+		"item": "xlfoodmod:baguette"
+	}
+}

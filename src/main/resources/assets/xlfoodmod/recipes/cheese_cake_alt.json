@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"MMM",
+		"SCS",
+		" F "
+	],
+	"key": {
+		"M": {
+			"item": "minecraft:milk_bucket"
+		},
+        "S": {
+			"item": "minecraft:sugar"
+		},
+        "C": {
+			"type": "forge:ore_dict",
+            "ore": "foodCheese"
+		},
+        "F": {
+			"type": "forge:ore_dict",
+         	"ore": "foodFlour"
+		}
+	},
+	"result": {
+		"item": "xlfoodmod:cheese_cake"
+	}
+}

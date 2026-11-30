@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FC"
+  ],
+  "key": {
+    "F": {
+      "type": "forge:ore_dict",
+      "ore": "foodFlour"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "cropCorn"
+    }
+  },
+	"result": {
+		"item": "xlfoodmod:corn_bread"
+	}
+}

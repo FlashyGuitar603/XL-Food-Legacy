@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"FFF"
+	],
+	"key": {
+		"F": {
+			"type": "forge:ore_dict",
+        	"ore": "foodFlour"
+		}
+	},
+	"result": {
+		"item": "xlfoodmod:burger_buns",
+		"count": 4
+	}
+}
