@@ -30,11 +30,6 @@ public class Cucumber extends BlockCrops {
 	}
 
 	@Override
-    public int quantityDropped(Random rand) {
-		return rand.nextInt(3) + 1;
-    }
-
-	@Override
 	protected boolean canSustainBush(IBlockState state)
     {
         return state.getBlock() instanceof BlockFarmland;
