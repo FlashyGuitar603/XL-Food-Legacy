@@ -131,14 +131,14 @@ public class ItemListxlfoodmod {
 	public static ItemFoodxlfoodmod strawberry_cupcake = new ItemFoodxlfoodmod("strawberry_cupcake", 3, 0.6F, false);
     //pies
 	public static Itemxlfoodmod pie_shell = new Itemxlfoodmod("pie_shell");
-	public static ItemFoodxlfoodmod apple_pie = new ItemFoodxlfoodmod("apple_pie", 5, 0.6F, false);
-	public static ItemFoodxlfoodmod golden_apple_pie = new ItemFoodxlfoodmod("golden_apple_pie", 5, 0.6F, false);
-	public static ItemFoodxlfoodmod cheese_pie = new ItemFoodxlfoodmod("cheese_pie", 2, 0.6F, false);
-	public static ItemFoodxlfoodmod chicken_pot_pie = new ItemFoodxlfoodmod("chicken_pot_pie", 7, 0.6F, false);
-	public static ItemFoodxlfoodmod chocolate_pie = new ItemFoodxlfoodmod("chocolate_pie", 2, 0.6F, false);
-	public static ItemFoodxlfoodmod bacon_pie = new ItemFoodxlfoodmod("bacon_pie", 4, 0.6F, false);
-	public static ItemFoodxlfoodmod fish_pie = new ItemFoodxlfoodmod("fish_pie", 6, 0.6F, false);
-	public static ItemFoodxlfoodmod strawberry_pie = new ItemFoodxlfoodmod("strawberry_pie", 2, 0.6F, false);
+	public static ItemFoodxlfoodmod apple_pie = new ItemFoodxlfoodmod("apple_pie", 7, 0.6F, false);
+	public static ItemFoodxlfoodmod golden_apple_pie = new ItemFoodxlfoodmod("golden_apple_pie", 10, 0.6F, false);
+	public static ItemFoodxlfoodmod cheese_pie = new ItemFoodxlfoodmod("cheese_pie", 6, 0.6F, false);
+	public static ItemFoodxlfoodmod chicken_pot_pie = new ItemFoodxlfoodmod("chicken_pot_pie", 11, 0.6F, false);
+	public static ItemFoodxlfoodmod chocolate_pie = new ItemFoodxlfoodmod("chocolate_pie", 7, 0.6F, false);
+	public static ItemFoodxlfoodmod bacon_pie = new ItemFoodxlfoodmod("bacon_pie", 8, 0.6F, false);
+	public static ItemFoodxlfoodmod fish_pie = new ItemFoodxlfoodmod("fish_pie", 11, 0.6F, false);
+	public static ItemFoodxlfoodmod strawberry_pie = new ItemFoodxlfoodmod("strawberry_pie", 7, 0.6F, false);
     //syrup, cream etc.
 	public static SauceBottle tomato_sauce = new SauceBottle("tomato_sauce");
 	public static HotSauce hot_sauce = new HotSauce("hot_sauce", 2, 0.6F, false);
