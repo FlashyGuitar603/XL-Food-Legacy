@@ -8,8 +8,7 @@
       "item": "minecraft:snowball"
     },
     {
-      "__comment": "xlfoodmod:cup_water",
-      "item": "xlfoodmod:cup_glass"
+      "item": "xlfoodmod:cup_water"
     }
   ],
   "result": {
