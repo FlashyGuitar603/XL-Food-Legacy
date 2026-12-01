@@ -28,5 +28,5 @@ assignees: ''
 
 **Environment**
  - Minecraft Version:
- - XL Food Mod Version:
+ - XL Food Mod Legacy Version:
  - Forge Version:

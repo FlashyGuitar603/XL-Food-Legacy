@@ -1,11 +1,11 @@
 [
 {
   "modid": "xlfoodmod",
-  "name": "XL Food Mod",
+  "name": "XL Food Mod Legaxy",
   "description": "A mod that adds more foods and crops to the game.",
-  "version": "1.9.2",
+  "version": "1.9.2-1",
   "mcversion": "1.12.2",
-  "url": "https://www.curseforge.com/minecraft/mc-mods/xl-food-mod",
+  "url": "https://www.curseforge.com/minecraft/mc-mods/",
   "updateUrl": "",
   "authorList": ["mariot7"],
   "credits": "SoBiohazardous - former author, Igrek - artist, geogeooo59 - French translation",

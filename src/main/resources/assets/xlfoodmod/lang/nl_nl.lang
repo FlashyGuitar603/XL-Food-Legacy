@@ -1,4 +1,4 @@
-itemGroup.tabXLFoodMod=XL Food Mod
+itemGroup.tabXLFoodMod=XL Food Mod Legacy
 tile.rock_salt.name=Steen zout
 tile.xlfoodmodgrass.name=Gras
 tile.vanilla_flower.name=Vanilla bloem
@@ -183,7 +183,7 @@ superenergydrink6.tooltip=%1$sNachtzicht III%2$s
 superenergydrink7.tooltip=%1$sOnzichtbaarheid III%2$s
 superenergydrink8.tooltip=%1$sKracht III (3:00)%2$s
 
-xlfoodmod.config.title=XL Food Mod Config
+xlfoodmod.config.title=XL Food Mod Legacy Config
 
 xlfoodmod.general.rocksaltgeneration=Rock Salt Generation Settings
 xlfoodmod.general.rocksaltgeneration.tooltip=Edit Rock Salt Generation Settings

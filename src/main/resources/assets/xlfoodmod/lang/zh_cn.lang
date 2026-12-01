@@ -1,4 +1,4 @@
-itemGroup.tabXLFoodMod=XL Food Mod
+itemGroup.tabXLFoodMod=XL Food Mod Legacy
 tile.rock_salt.name=矿盐
 tile.xlfoodmodgrass.name=草
 tile.vanilla_flower.name=香草花
@@ -18,7 +18,6 @@ item.pepper_seeds.name=胡椒籽
 item.pepper.name=胡椒
 tile.corn_plant.name=玉米植株
 item.corn_seeds.name=玉米种子
-item.raw_corn.name=生玉米
 item.corn.name=熟玉米
 tile.cucumber_plant.name=黄瓜植株
 item.cucumber_seeds.name=黄瓜种子
@@ -184,7 +183,7 @@ superenergydrink6.tooltip=%1$s夜视 III%2$s
 superenergydrink7.tooltip=%1$s隐身 III%2$s
 superenergydrink8.tooltip=%1$s力量 III (3:00)%2$s
 
-xlfoodmod.config.title=XL Food Mod Config
+xlfoodmod.config.title=XL Food Mod Legacy Config
 
 xlfoodmod.general.rocksaltgeneration=Rock Salt Generation Settings
 xlfoodmod.general.rocksaltgeneration.tooltip=Edit Rock Salt Generation Settings
