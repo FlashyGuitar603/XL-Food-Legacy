@@ -1,19 +1,16 @@
 {
-	"type": "forge:ore_shaped",
-	"pattern": [
-		"MMM",
-		"MSM"
-	],
-	"key": {
-		"M": {
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
 			"item": "minecraft:milk_bucket"
 		},
-		"S": {
-            "type": "forge:ore_dict",
+		{
+			"type": "forge:ore_dict",
 			"ore": "itemSalt"
 		}
-	},
+	],
 	"result": {
-		"item": "xlfoodmod:butter", "count": 2
+		"item": "xlfoodmod:butter",
+		"count": 2
 	}
 }
