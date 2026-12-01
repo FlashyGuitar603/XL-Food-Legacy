@@ -22,13 +22,20 @@ public class CupWater extends ItemFood {
         setRegistryName(name);
     }
 
+    @Override
+    public int getMaxItemUseDuration(ItemStack stack)
+    {
+        return 8;
+    }
     public void registerItemModel() {
         Main.proxy.registerItemRenderer(this, 0, name);
     }
 
+    @Override
     protected void onFoodEaten(ItemStack itemstack, World world, EntityPlayer player) {
-        // does not in fact work
-        player.curePotionEffects(itemstack);
+        // does not in fact cure all potion effects
+        //player.curePotionEffects(itemstack);
+        player.extinguish();
         player.inventory.addItemStackToInventory(new ItemStack(ItemListxlfoodmod.cup_glass));
     }
 
