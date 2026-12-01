@@ -1,6 +1,7 @@
 package mariot7.xlfoodmod;
 
 import mariot7.xlfoodmod.config.Configurationxlfoodmod;
+import mariot7.xlfoodmod.datafixer.*;
 import mariot7.xlfoodmod.init.BlockListxlfoodmod;
 import mariot7.xlfoodmod.init.ItemListxlfoodmod;
 import mariot7.xlfoodmod.init.Plugins;
@@ -10,8 +11,10 @@ import mariot7.xlfoodmod.world.WorldGeneratorVanillaFlowerxlfoodmod;
 import mariot7.xlfoodmod.world.WorldGeneratorGrassxlfoodmod;
 import net.minecraft.block.Block;
 import net.minecraft.item.Item;
+import net.minecraft.util.datafix.FixTypes;
 import net.minecraftforge.client.event.ModelRegistryEvent;
 import net.minecraftforge.common.config.Configuration;
+import net.minecraftforge.common.util.ModFixs;
 import net.minecraftforge.event.RegistryEvent;
 import net.minecraftforge.fml.common.FMLCommonHandler;
 import net.minecraftforge.fml.common.Mod;
@@ -78,7 +81,17 @@ public class Main {
 		this.proxy.init(event);
 		FMLCommonHandler.instance().bus().register(instance);
 		Plugins.init();
-    }
+
+		// Mod fixes
+		ModFixs modFixer = FMLCommonHandler.instance().getDataFixer().init(Reference.MOD_ID, 1);
+
+		modFixer.registerFix(FixTypes.ITEM_INSTANCE, new bowl_swap());
+		modFixer.registerFix(FixTypes.ITEM_INSTANCE, new bottom_bun_swap());
+		modFixer.registerFix(FixTypes.ITEM_INSTANCE, new top_bun_swap());
+		modFixer.registerFix(FixTypes.ITEM_INSTANCE, new cooked_dough_swap());
+		modFixer.registerFix(FixTypes.ITEM_INSTANCE, new raw_corn_swap());
+		modFixer.registerFix(FixTypes.ITEM_INSTANCE, new rice_seeds_swap());
+	}
 
 	@EventHandler
     public void postInit(FMLPostInitializationEvent postEvent)
