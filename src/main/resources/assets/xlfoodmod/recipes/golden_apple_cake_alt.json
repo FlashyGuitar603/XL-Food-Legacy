@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"MMM",
+		"SCS",
+		" F "
+	],
+	"key": {
+		"M": {
+			"item": "minecraft:milk_bucket"
+		},
+        "S": {
+			"item": "minecraft:sugar"
+		},
+        "C": {
+			"item": "minecraft:golden_apple",
+			"data": 0
+		},
+        "F": {
+			"type": "forge:ore_dict",
+         	"ore": "foodFlour"
+		}
+	},
+	"result": {
+		"item": "xlfoodmod:golden_apple_cake"
+	}
+}
