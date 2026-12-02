@@ -160,7 +160,9 @@ item.cup_glass.name=Glass Cup
 item.cup_water.name=Water Cup
 item.shake.name=Chocolate Shake
 tile.explosive_cake.name=Explosive Cake
+tile.golden_apple_cake.name=Golden Apple Cake
 
+golden_apple_cake.tooltip=%1$sRegeneration for (0:15)%2$s
 nether_cake.tooltip=%1$sFire ressistence for (0:15)%2$s
 jaffa.tooltip=You feel an uncontrollable urge to automate these
 juice.tooltip=%1$sSpeed (0:30)%2$s
