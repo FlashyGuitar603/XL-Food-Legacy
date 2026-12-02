@@ -160,7 +160,10 @@ item.cup_glass.name=Glass Cup
 item.cup_water.name=Water Cup
 item.shake.name=Chocolate Shake
 tile.explosive_cake.name=Explosive Cake
+tile.golden_apple_cake.name=Golden Apple Cake
 
+golden_apple_cake.tooltip=%1$sRegeneration for (0:15)%2$s
+nether_cake.tooltip=%1$sFire ressistence for (0:15)%2$s
 jaffa.tooltip=You feel an uncontrollable urge to automate these
 juice.tooltip=%1$sSpeed (0:30)%2$s
 slushie.tooltip=%1$sSpeed II (0:15)%2$s
@@ -184,6 +187,8 @@ superenergydrink7.tooltip=%1$sInvisibility III%2$s
 superenergydrink8.tooltip=%1$sStrength III (3:00)%2$s
 
 xlfoodmod.config.title=XL Food Mod Legacy Config
+
+xlfoodmod.general.generalconfigs=General Configs
 
 xlfoodmod.general.rocksaltgeneration=Rock Salt Generation Settings
 xlfoodmod.general.rocksaltgeneration.tooltip=Edit Rock Salt Generation Settings

@@ -161,6 +161,7 @@ item.cup_water.name=Water Cup
 item.shake.name=Chocolate Shake
 tile.explosive_cake.name=Explosive Cake
 
+nether_cake.tooltip=%1$sFire ressistence for (0:15)%2$s
 jaffa.tooltip=You feel an uncontrollable urge to automate these
 juice.tooltip=%1$sSnelheid (0:30)%2$s
 slushie.tooltip=%1$sSnelheid II (0:15)%2$s
