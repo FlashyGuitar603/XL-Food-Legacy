@@ -3,7 +3,6 @@ package mariot7.xlfoodmod.plugin;
 import cofh.core.util.helpers.ItemHelper;
 import cofh.thermalexpansion.util.managers.machine.InsolatorManager;
 import cofh.thermalexpansion.util.managers.machine.TransposerManager;
-
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraftforge.fluids.FluidStack;
@@ -33,8 +32,7 @@ public class Thermal {
 
         // Fluid Transposer
 
-        TransposerManager.addFillRecipe(4000, new ItemStack(cup_glass), new ItemStack(cup_water), new FluidStack(WATER, 1000), true);
-        //TransposerManager.addExtractRecipe(400, new ItemStack(tropicsWaterBucket), new ItemStack(BUCKET), new FluidStack(TCFluidRegistry.tropicsWater, 1000), 100, false);
+        TransposerManager.addFillRecipe(4000, new ItemStack(cup_glass), new ItemStack(cup_water), new FluidStack(WATER, 250), true);
     }
 
     public static void postInit() {}
