@@ -6,36 +6,44 @@ import net.minecraftforge.common.config.Config.RangeDouble;
 import net.minecraftforge.common.config.Config.RangeInt;
 import net.minecraftforge.common.config.Config.RequiresMcRestart;
 import net.minecraftforge.common.config.Config.RequiresWorldRestart;
-import net.minecraftforge.common.config.ConfigManager;
-import net.minecraftforge.fml.client.event.ConfigChangedEvent;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
+//import net.minecraftforge.common.config.ConfigManager;
+//import net.minecraftforge.fml.client.event.ConfigChangedEvent;
+//import net.minecraftforge.fml.common.Mod;
+//import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 
 @Config(modid = Reference.MOD_ID)
 @Config.LangKey("xlfoodmod.config.title")
 public class Configurationxlfoodmod {
 
-	public static class SquidDrops {
-		@Config.Comment("Enable extra squid drops")
-		public static boolean squiddrops = true;
-	}
-
-	public static class enableThermalPlugin {
-		@Config.Comment("Enable extra squid drops")
-		public static boolean thermalPlugin = true;
-	}
+	@Config.Comment("General Configs")
+	public static MiscConfigs miscconfigs = new MiscConfigs();
 
 	@Config.Comment("Rock Salt Generation Settings")
     public static RockSaltGeneration rocksaltgeneration = new RockSaltGeneration();
-	
+
 	@Config.Comment("Grass Generation Settings")
     public static GrassGeneration grassgeneration = new GrassGeneration();
-	
+
 	@Config.Comment("Vanilla Flower Generation Settings")
     public static VanillaFlowerGeneration vanillaflowergeneration = new VanillaFlowerGeneration();
-	
+
+	public static class MiscConfigs {
+
+		@RequiresMcRestart
+		@Config.Comment("Enable extra squid drops")
+		public static boolean squidDrops = true;
+
+		@RequiresMcRestart
+		@Config.Comment("Enable Thermal Expansion plugin")
+		public static boolean thermalPlugin = true;
+
+		@RequiresMcRestart
+		@Config.Comment("Weather or not the Explosive Cakes explodes with the same power as a bed in the nether or just kills the player.")
+		public static boolean explosiveCakeExplodes = false;
+	}
+
 	public static class RockSaltGeneration {
-		
+
 		@RequiresMcRestart
         @Config.Comment("Enable the generation of Rock Salt")
         public boolean rockgen = true;
@@ -55,24 +63,24 @@ public class Configurationxlfoodmod {
 		@RequiresWorldRestart
 		@Config.Comment("Maximum height for the ore")
 		public int maxy = 64;
-		
+
 		@RequiresWorldRestart
 		@Config.Comment("Maximum veins per chunk")
 		public int chancestospawn = 6;
-		
+
 	}
-	
+
 	public static class GrassGeneration {
-		
+
 		@RequiresMcRestart
 		@Config.Comment("Enable the generation of Grass")
         public boolean grassgen = true;
-		
+
 		@RangeInt(min = 0, max = 255) 
 		@RequiresWorldRestart
 		@Config.Comment("Minimum amount of Grass in a chunk")
 		public int minchunk = 1;
-		
+
 		@RangeInt(min = 2, max = 256) 
 		@RequiresWorldRestart
 		@Config.Comment("Maximum amount of Grass in a chunk")
@@ -85,64 +93,62 @@ public class Configurationxlfoodmod {
 		@RangeDouble(min = 0, max = 1) 
 		@Config.Comment("Chance of dropping Rice Seeds")
 		public double ricechance = 0.2;
-		
+
 		@RangeDouble(min = 0, max = 1) 
 		@Config.Comment("Chance of dropping Pepper Seeds")
 		public double pepperchance = 0.2;
-		
+
 		@RangeDouble(min = 0, max = 1) 
 		@Config.Comment("Chance of dropping Corn Seeds")
 		public double cornchance = 0.2;
-		
+
 		@RangeDouble(min = 0, max = 1) 
 		@Config.Comment("Chance of dropping Cucumber Seeds")
 		public double cucumberchance = 0.2;
-		
+
 		@RangeDouble(min = 0, max = 1) 
 		@Config.Comment("Chance of dropping Lettuce Seeds")
 		public double lettucechance = 0.2;
-		
+
 		@RangeDouble(min = 0, max = 1) 
 		@Config.Comment("Chance of dropping Onion")
 		public double onionchance = 0.2;
-		
+
 		@RangeDouble(min = 0, max = 1) 
 		@Config.Comment("Chance of dropping Tomato Seeds")
 		public double tomatochance = 0.2;
-		
+
 		@RangeDouble(min = 0, max = 1) 
 		@Config.Comment("Chance of dropping Strawberry Seeds")
 		public double strawberrychance = 0.2;
-		
+
 	}
-	
+
 	public static class VanillaFlowerGeneration {
-		
+
 		@RequiresMcRestart
         @Config.Comment("Enable the generation of Vanilla Flowers")
         public boolean flowergen = true;
-		
+
 		@RangeInt(min = 0, max = 255) 
 		@RequiresWorldRestart
 		@Config.Comment("Minimum amount of Vanilla Flowers in a chunk")
 		public int minchunk = 0;
-		
+
 		@RangeInt(min = 2, max = 256) 
 		@RequiresWorldRestart
 		@Config.Comment("Maximum amount of Vanilla Flowers in a chunk")
 		public int maxchunk = 2;
-		
+
 	}
-    
+	/*
     @Mod.EventBusSubscriber
-	private static class EventHandler {  
+	private static class EventHandler {
     	@SubscribeEvent
     	public static void configChanged(ConfigChangedEvent.OnConfigChangedEvent event) {
     		if (event.getModID().equals(Reference.MOD_ID)) {
     			ConfigManager.sync(Reference.MOD_ID, Config.Type.INSTANCE);
     		}
     	}
-    }
-    
-
+    }*/
 }
