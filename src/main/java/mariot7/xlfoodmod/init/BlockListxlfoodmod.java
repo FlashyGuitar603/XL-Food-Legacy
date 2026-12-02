@@ -28,6 +28,7 @@ public class BlockListxlfoodmod {
 	public static Pizza pizza = new Pizza("pizza", 18, 0.2F);
 	public static OrangeSapling orange_sapling = new OrangeSapling("orange_sapling");
 	public static ExplosiveCake explosive_cake = new ExplosiveCake("explosive_cake");
+	public static GoldenAppleCake golden_apple_cake = new  GoldenAppleCake("golden_apple_cake", 17, 0.2F);
 
 
 	public static void register(IForgeRegistry<Block> registry) {
@@ -52,6 +53,7 @@ public class BlockListxlfoodmod {
 		registry.registerAll(pizza);
 		registry.registerAll(orange_sapling);
 		registry.registerAll(explosive_cake);
+		registry.registerAll(golden_apple_cake);
 
 	}
 
@@ -69,6 +71,7 @@ public class BlockListxlfoodmod {
 		registry.register(pizza.createItemBlock());
 		registry.register(orange_sapling.createItemBlock());
 		registry.register(explosive_cake.createItemBlock());
+		registry.register(golden_apple_cake.createItemBlock());
 
 	}
 
@@ -86,5 +89,6 @@ public class BlockListxlfoodmod {
 		pizza.registerItemModel(Item.getItemFromBlock(pizza));
 		orange_sapling.registerItemModel(Item.getItemFromBlock(orange_sapling));
 		explosive_cake.registerItemModel(Item.getItemFromBlock(explosive_cake));
+		golden_apple_cake.registerItemModel(Item.getItemFromBlock(golden_apple_cake));
 	}
 }
