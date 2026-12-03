@@ -4,11 +4,13 @@ import mariot7.xlfoodmod.plugin.Thermal;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 
-import static mariot7.xlfoodmod.config.Configurationxlfoodmod.MiscConfigs.*;
+//import static mariot7.xlfoodmod.config.Configurationxlfoodmod.MiscConfigs.*;
 
 public class Plugins {
 
     // Of course, I'm ripping code I wrote for Tropicraft Legacy and you can't stop me.
+
+    public static boolean thermalPlugin = true;
 
     @SubscribeEvent
     public static void preInit() {

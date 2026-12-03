@@ -26,7 +26,7 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 
 import java.util.List;
 
-import static mariot7.xlfoodmod.config.Configurationxlfoodmod.MiscConfigs.*;
+//import static mariot7.xlfoodmod.config.Configurationxlfoodmod.MiscConfigs.*;
 
 public class ExplosiveCake extends Block {
 
@@ -78,11 +78,12 @@ public class ExplosiveCake extends Block {
         return new ItemStack(Item.getItemFromBlock(this));
     }
 
+    public static boolean explosiveCakeExplodes = true;
+
     /**
      * Called when the block is right-clicked by a player.
      */
     @Override
-
     public boolean onBlockActivated(World worldIn, BlockPos pos, IBlockState state, EntityPlayer playerIn, EnumHand hand, EnumFacing facing, float hitX, float hitY, float hitZ) {
         if (!playerIn.canEat(false))
         {

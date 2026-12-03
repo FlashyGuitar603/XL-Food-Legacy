@@ -10,11 +10,13 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import java.util.List;
 
-import static mariot7.xlfoodmod.config.Configurationxlfoodmod.MiscConfigs.*;
+//import static mariot7.xlfoodmod.config.Configurationxlfoodmod.MiscConfigs.*;
 
 // Some code borrowed from reliquary
 @Mod.EventBusSubscriber(modid = Reference.MOD_ID)
 public class MobLoot {
+
+    public static boolean squidDrops = true;
 
     private static final List<String> ENTITY_TABLES = ImmutableList.of("squid");
 

@@ -11,8 +11,8 @@ import net.minecraftforge.common.config.Config.RequiresWorldRestart;
 @Config.LangKey("xlfoodmod.config.title")
 public class Configurationxlfoodmod {
 
-	@Config.Comment("General Configs")
-	public static MiscConfigs miscconfigs = new MiscConfigs();
+	//@Config.Comment("General Configs")
+	//public static MiscConfigs miscConfigs = new MiscConfigs();
 
 	@Config.Comment("Rock Salt Generation Settings")
     public static RockSaltGeneration rocksaltgeneration = new RockSaltGeneration();
@@ -23,6 +23,7 @@ public class Configurationxlfoodmod {
 	@Config.Comment("Vanilla Flower Generation Settings")
     public static VanillaFlowerGeneration vanillaflowergeneration = new VanillaFlowerGeneration();
 
+	/*
 	public static class MiscConfigs {
 
 		@RequiresMcRestart
@@ -36,7 +37,7 @@ public class Configurationxlfoodmod {
 		@RequiresMcRestart
 		@Config.Comment("Weather or not the Explosive Cakes explodes with the same power as a bed in the nether or just kills the player.")
 		public static boolean explosiveCakeExplodes = false;
-	}
+	}*/
 
 	public static class RockSaltGeneration {
 
