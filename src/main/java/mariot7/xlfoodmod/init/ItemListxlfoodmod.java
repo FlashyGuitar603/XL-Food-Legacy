@@ -132,7 +132,7 @@ public class ItemListxlfoodmod {
     //pies
 	public static Itemxlfoodmod pie_shell = new Itemxlfoodmod("pie_shell");
 	public static ItemFoodxlfoodmod apple_pie = new ItemFoodxlfoodmod("apple_pie", 7, 0.6F, false);
-	public static ItemFoodxlfoodmod golden_apple_pie = new ItemFoodxlfoodmod("golden_apple_pie", 10, 0.6F, false);
+	public static GoldApplePie golden_apple_pie = new GoldApplePie("golden_apple_pie", 10, 0.6F, false);
 	public static ItemFoodxlfoodmod cheese_pie = new ItemFoodxlfoodmod("cheese_pie", 6, 0.6F, false);
 	public static ItemFoodxlfoodmod chicken_pot_pie = new ItemFoodxlfoodmod("chicken_pot_pie", 11, 0.6F, false);
 	public static ItemFoodxlfoodmod chocolate_pie = new ItemFoodxlfoodmod("chocolate_pie", 7, 0.6F, false);
