@@ -1,0 +1,26 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"MMM",
+		"SCS",
+		"WWW"
+	],
+	"key": {
+		"M": {
+			"item": "minecraft:milk_bucket"
+		},
+        "S": {
+			"item": "minecraft:sugar"
+		},
+        "C": {
+			"item": "xlfoodmod:jaffa"
+		},
+        "W": {
+			"type": "forge:ore_dict",
+         	"ore": "cropWheat"
+		}
+	},
+	"result": {
+		"item": "xlfoodmod:jaffa_cake"
+	}
+}
