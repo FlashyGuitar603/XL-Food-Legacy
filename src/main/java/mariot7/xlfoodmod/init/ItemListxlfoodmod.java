@@ -47,6 +47,7 @@ public class ItemListxlfoodmod {
 	public static ItemFoodxlfoodmod waffle = new ItemFoodxlfoodmod("waffle", 5, 0.6F, false);
 	public static Bowl macaroni_and_cheese = new Bowl("macaroni_and_cheese", 9, 0.6F, false);
 	public static Bowl rice_cereal = new Bowl("rice_cereal", 6, 0.6F, false);
+	public static ItemFoodxlfoodmod popcorn = new ItemFoodxlfoodmod("popcorn", 2,0.6F, false);
 	//traditional food
 	public static Bowl spaghetti = new Bowl("spaghetti", 9, 0.6F, false);
 	public static ItemFoodxlfoodmod enchilada = new ItemFoodxlfoodmod("enchilada", 16, 0.6F, false);
@@ -232,6 +233,7 @@ public class ItemListxlfoodmod {
 		OreDictionary.registerOre("foodWaffles", waffle);
 		registry.registerAll(macaroni_and_cheese);
 		registry.registerAll(rice_cereal);
+		registry.registerAll(popcorn);
 		//traditional food
 		registry.registerAll(spaghetti);
 		registry.registerAll(enchilada);
@@ -395,6 +397,7 @@ public class ItemListxlfoodmod {
 		pancake.registerItemModel();
 		waffle.registerItemModel();
 		rice_cereal.registerItemModel();
+		popcorn.registerItemModel();
 		macaroni_and_cheese.registerItemModel();
 		//traditional food
 		spaghetti.registerItemModel();

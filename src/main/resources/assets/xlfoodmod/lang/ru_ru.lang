@@ -162,6 +162,7 @@ item.shake.name=Chocolate Shake
 tile.explosive_cake.name=Explosive Cake
 tile.golden_apple_cake.name=Golden Apple Cake
 tile.jaffa_cake.name=Jaffa Cake
+item.popcorn.name=Popcorn
 
 explosive_cake.tooltip=%1$sAn explosive surprise%2$s
 gold_apple_pie.tooltip=%1$sRegeneration II (0:5)%2$s
