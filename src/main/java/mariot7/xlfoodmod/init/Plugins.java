@@ -4,7 +4,7 @@ import mariot7.xlfoodmod.plugin.Thermal;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 
-import static mariot7.xlfoodmod.config.Configurationxlfoodmod.enableThermalPlugin.thermalPlugin;
+import static mariot7.xlfoodmod.config.Configurationxlfoodmod.MiscConfigs.*;
 
 public class Plugins {
 

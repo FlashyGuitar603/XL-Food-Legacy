@@ -26,7 +26,7 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 
 import java.util.List;
 
-import static mariot7.xlfoodmod.config.Configurationxlfoodmod.MiscConfigs.explosiveCakeExplodes;
+import static mariot7.xlfoodmod.config.Configurationxlfoodmod.MiscConfigs.*;
 
 public class ExplosiveCake extends Block {
 

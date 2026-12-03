@@ -6,10 +6,6 @@ import net.minecraftforge.common.config.Config.RangeDouble;
 import net.minecraftforge.common.config.Config.RangeInt;
 import net.minecraftforge.common.config.Config.RequiresMcRestart;
 import net.minecraftforge.common.config.Config.RequiresWorldRestart;
-//import net.minecraftforge.common.config.ConfigManager;
-//import net.minecraftforge.fml.client.event.ConfigChangedEvent;
-//import net.minecraftforge.fml.common.Mod;
-//import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 
 @Config(modid = Reference.MOD_ID)
 @Config.LangKey("xlfoodmod.config.title")
@@ -141,14 +137,4 @@ public class Configurationxlfoodmod {
 		public int maxchunk = 2;
 
 	}
-	/*
-    @Mod.EventBusSubscriber
-	private static class EventHandler {
-    	@SubscribeEvent
-    	public static void configChanged(ConfigChangedEvent.OnConfigChangedEvent event) {
-    		if (event.getModID().equals(Reference.MOD_ID)) {
-    			ConfigManager.sync(Reference.MOD_ID, Config.Type.INSTANCE);
-    		}
-    	}
-    }*/
 }
