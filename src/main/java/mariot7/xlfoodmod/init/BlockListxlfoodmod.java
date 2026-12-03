@@ -19,17 +19,17 @@ public class BlockListxlfoodmod {
 	public static Onion onion_plant = new Onion("onion_plant");
 	public static Tomato tomato_plant = new Tomato("tomato_plant");
 	public static Strawberry strawberry_plant = new Strawberry("strawberry_plant");
-	public static ChocolateCake chocolate_cake = new ChocolateCake("chocolate_cake", 14, 0.2F);
-	public static OreoCake oreo_cake = new OreoCake("oreo_cake", 17, 0.2F);
-	public static CheeseCake cheese_cake = new CheeseCake("cheese_cake", 15, 0.2F);
+	public static XLCake chocolate_cake = new XLCake("chocolate_cake", 14, 0.2F);
+	public static XLCake oreo_cake = new XLCake("oreo_cake", 17, 0.2F);
+	public static XLCake cheese_cake = new XLCake("cheese_cake", 15, 0.2F);
 	public static NetherCake nether_cake = new NetherCake("nether_cake", 14, 0.2F);
-	public static StrawberryCake strawberry_cake = new StrawberryCake("strawberry_cake", 15, 0.2F);
-	public static PumpkinCake pumpkin_cake = new PumpkinCake("pumpkin_cake", 14, 0.2F);
+	public static XLCake strawberry_cake = new XLCake("strawberry_cake", 15, 0.2F);
+	public static XLCake pumpkin_cake = new XLCake("pumpkin_cake", 14, 0.2F);
 	public static Pizza pizza = new Pizza("pizza", 18, 0.2F);
 	public static OrangeSapling orange_sapling = new OrangeSapling("orange_sapling");
 	public static ExplosiveCake explosive_cake = new ExplosiveCake("explosive_cake");
 	public static GoldenAppleCake golden_apple_cake = new  GoldenAppleCake("golden_apple_cake", 17, 0.2F);
-	public static ChocolateCake jaffa_cake = new ChocolateCake("jaffa_cake", 14, 0.2F);
+	public static XLCake jaffa_cake = new XLCake("jaffa_cake", 14, 0.2F);
 
 
 	public static void register(IForgeRegistry<Block> registry) {
