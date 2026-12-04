@@ -1,0 +1,21 @@
+{
+  "type": "xlfoodmod:tool_damage_shaped",
+  "pattern": [
+    "P ",
+    " S"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:iron_sword",
+      "data": 32767
+    },
+    "P": {
+      "item": "minecraft:potato"
+    }
+  },
+  "result": {
+    "item": "xlfoodmod:french_fries",
+    "count": 4
+  },
+  "damage": 5
+}
