@@ -11,7 +11,6 @@ import mariot7.xlfoodmod.world.WorldGeneratorVanillaFlowerxlfoodmod;
 import mariot7.xlfoodmod.world.WorldGeneratorGrassxlfoodmod;
 import net.minecraft.block.Block;
 import net.minecraft.item.Item;
-import net.minecraft.util.datafix.FixTypes;
 import net.minecraftforge.client.event.ModelRegistryEvent;
 import net.minecraftforge.common.config.Configuration;
 import net.minecraftforge.common.util.ModFixs;
@@ -25,6 +24,8 @@ import net.minecraftforge.fml.common.event.FMLPostInitializationEvent;
 import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.common.registry.GameRegistry;
+
+import static net.minecraft.util.datafix.FixTypes.*;
 
 @Mod(modid = Reference.MOD_ID, name = Reference.MOD_NAME, version = Reference.VERSION, updateJSON = Reference.updateJSON)
 public class Main {
@@ -85,12 +86,13 @@ public class Main {
 		// Mod fixes
 		ModFixs modFixer = FMLCommonHandler.instance().getDataFixer().init(Reference.MOD_ID, 1);
 
-		modFixer.registerFix(FixTypes.ITEM_INSTANCE, new bowl_swap());
-		modFixer.registerFix(FixTypes.ITEM_INSTANCE, new bottom_bun_swap());
-		modFixer.registerFix(FixTypes.ITEM_INSTANCE, new top_bun_swap());
-		modFixer.registerFix(FixTypes.ITEM_INSTANCE, new cooked_dough_swap());
-		modFixer.registerFix(FixTypes.ITEM_INSTANCE, new raw_corn_swap());
-		modFixer.registerFix(FixTypes.ITEM_INSTANCE, new rice_seeds_swap());
+		modFixer.registerFix(ITEM_INSTANCE, new bowl_swap());
+		modFixer.registerFix(ITEM_INSTANCE, new bottom_bun_swap());
+		modFixer.registerFix(ITEM_INSTANCE, new top_bun_swap());
+		modFixer.registerFix(ITEM_INSTANCE, new cooked_dough_swap());
+		modFixer.registerFix(ITEM_INSTANCE, new raw_corn_swap());
+		modFixer.registerFix(ITEM_INSTANCE, new rice_seeds_swap());
+		modFixer.registerFix(ITEM_INSTANCE, new vanilla_extract_swap());
 	}
 
 	@EventHandler

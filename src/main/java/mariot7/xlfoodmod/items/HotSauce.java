@@ -27,19 +27,8 @@ public class HotSauce extends ItemFood {
         Main.proxy.registerItemRenderer(this, 0, name);
     }
 
-    @Override
-    public Item getContainerItem() {
-        return Items.GLASS_BOTTLE;
-    }
-
-    @Override
-    public boolean hasContainerItem() {
-        return Items.GLASS_BOTTLE != null;
-    }
-
     protected void onFoodEaten(ItemStack itemstack, World world, EntityPlayer player) {
         player.setFire(30);
-        //player.inventory.addItemStackToInventory(new ItemStack(Items.GLASS_BOTTLE));
     }
 
     @Override

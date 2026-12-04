@@ -26,6 +26,7 @@ public class ItemListxlfoodmod {
 	public static ItemSeedsxlfoodmod strawberry_seeds = new ItemSeedsxlfoodmod(BlockListxlfoodmod.strawberry_plant, Blocks.FARMLAND, "strawberry_seeds");
 	public static ItemFoodxlfoodmod strawberry = new ItemFoodxlfoodmod("strawberry", 1, 0.6F, false);
 	public static ItemFoodxlfoodmod orange = new ItemFoodxlfoodmod("orange", 1, 0.6F, false);
+	//public static PoisonApple poison_apple = new PoisonApple("poison_apple", 5, 0.6F, false);
 	//other foods
 	public static ItemFoodxlfoodmod salt = new ItemFoodxlfoodmod("salt", -2, 0.2F, false);
 	public static ItemFoodxlfoodmod dough = new ItemFoodxlfoodmod("dough", 1, 0.6F, false);
@@ -48,6 +49,7 @@ public class ItemListxlfoodmod {
 	public static Bowl macaroni_and_cheese = new Bowl("macaroni_and_cheese", 9, 0.6F, false);
 	public static Bowl rice_cereal = new Bowl("rice_cereal", 6, 0.6F, false);
 	public static ItemFoodxlfoodmod popcorn = new ItemFoodxlfoodmod("popcorn", 2,0.6F, false);
+	//public static ItemFoodxlfoodmod fish_n_chips = new ItemFoodxlfoodmod("fish_n_chips", 1, 0.6F, false);
 	//traditional food
 	public static Bowl spaghetti = new Bowl("spaghetti", 9, 0.6F, false);
 	public static ItemFoodxlfoodmod enchilada = new ItemFoodxlfoodmod("enchilada", 16, 0.6F, false);
@@ -78,6 +80,7 @@ public class ItemListxlfoodmod {
 	public static ItemFoodxlfoodmod taco = new ItemFoodxlfoodmod("taco", 7, 0.6F, false);
 	public static ItemFoodxlfoodmod burrito = new ItemFoodxlfoodmod("burrito", 7, 0.6F, true);
 	public static ItemFoodxlfoodmod kebab = new ItemFoodxlfoodmod("kebab", 12, 0.4F, true);
+	//public static ItemFoodxlfoodmod french_fries = new ItemFoodxlfoodmod("french_fries", 1, 0.6F, false);
 	//sandwiches
 	public static ItemFoodxlfoodmod chicken_sandwich = new ItemFoodxlfoodmod("chicken_sandwich", 10, 0.6F, false);
 	public static ItemFoodxlfoodmod blt_sandwich = new ItemFoodxlfoodmod("blt_sandwich", 12, 0.4F, false);
@@ -141,11 +144,11 @@ public class ItemListxlfoodmod {
 	public static ItemFoodxlfoodmod fish_pie = new ItemFoodxlfoodmod("fish_pie", 11, 0.6F, false);
 	public static ItemFoodxlfoodmod strawberry_pie = new ItemFoodxlfoodmod("strawberry_pie", 7, 0.6F, false);
     //syrup, cream etc.
-	public static SauceBottle tomato_sauce = new SauceBottle("tomato_sauce");
+	public static Itemxlfoodmod tomato_sauce = new Itemxlfoodmod("tomato_sauce");
 	public static HotSauce hot_sauce = new HotSauce("hot_sauce", 2, 0.6F, false);
-	public static SauceBottle chocolate_syrup = new SauceBottle("chocolate_syrup");
-	public static SauceBottle vanilla_extract = new SauceBottle("vanilla_extract");
-	public static SauceBottle vanilla_cream = new SauceBottle("vanilla_cream");
+	public static Itemxlfoodmod chocolate_syrup = new Itemxlfoodmod("chocolate_syrup");
+	//public static Itemxlfoodmod vanilla_extract = new Itemxlfoodmod("vanilla_extract");
+	public static Itemxlfoodmod vanilla_cream = new Itemxlfoodmod("vanilla_cream");
 	//drinks
 	public static Itemxlfoodmod empty_can = new Itemxlfoodmod("empty_can");
 	public static SpeedyEnergyDrink speedy_energy_drink = new SpeedyEnergyDrink("speedy_energy_drink", 0, 0.0F, false);
@@ -177,33 +180,48 @@ public class ItemListxlfoodmod {
 		OreDictionary.registerOre("foodFriedrice", fried_rice);
 		registry.registerAll(pepper_seeds);
 		OreDictionary.registerOre("seedPepper", pepper_seeds);
+		OreDictionary.registerOre("listAllSeed", pepper_seeds);
+		OreDictionary.registerOre("seed", pepper_seeds);
 		registry.registerAll(pepper);
 		OreDictionary.registerOre("cropPepper", pepper);
 		registry.registerAll(corn_seeds);
 		OreDictionary.registerOre("seedCorn", corn_seeds);
+		OreDictionary.registerOre("listAllSeed", corn_seeds);
+		OreDictionary.registerOre("seed", corn_seeds);
 		registry.registerAll(corn);
 		OreDictionary.registerOre("cropCorn", corn);
 		registry.registerAll(cucumber_seeds);
 		OreDictionary.registerOre("seedCucumber", cucumber_seeds);
+		OreDictionary.registerOre("listAllSeed", cucumber_seeds);
+		OreDictionary.registerOre("seed", cucumber_seeds);
 		registry.registerAll(cucumber);
 		OreDictionary.registerOre("cropCucumber", cucumber);
 		registry.registerAll(lettuce_seeds);
 		OreDictionary.registerOre("seedLettuce", lettuce_seeds);
+		OreDictionary.registerOre("listAllSeed", lettuce_seeds);
+		OreDictionary.registerOre("seed", lettuce_seeds);
 		registry.registerAll(lettuce);
 		OreDictionary.registerOre("cropLettuce", lettuce);
 		registry.registerAll(onion);
 		OreDictionary.registerOre("seedOnion", onion);
+		OreDictionary.registerOre("listAllSeed", onion);
+		OreDictionary.registerOre("seed", onion);
 		OreDictionary.registerOre("cropOnion", onion);
 		registry.registerAll(tomato_seeds);
 		OreDictionary.registerOre("seedTomato", tomato_seeds);
+		OreDictionary.registerOre("listAllSeed", tomato_seeds);
+		OreDictionary.registerOre("seed", tomato_seeds);
 		registry.registerAll(tomato);
 		OreDictionary.registerOre("cropTomato", tomato);
 		registry.registerAll(strawberry_seeds);
 		OreDictionary.registerOre("seedStrawberry", strawberry_seeds);
+		OreDictionary.registerOre("listAllSeed", strawberry_seeds);
+		OreDictionary.registerOre("seed", strawberry_seeds);
 		registry.registerAll(strawberry);
 		OreDictionary.registerOre("cropStrawberry", strawberry);
 		registry.registerAll(orange);
 		OreDictionary.registerOre("cropOrange", orange);
+		//registry.registerAll(poison_apple);
 		//other foods
 		registry.registerAll(salt);
 		OreDictionary.registerOre("itemSalt", salt);
@@ -234,6 +252,7 @@ public class ItemListxlfoodmod {
 		registry.registerAll(macaroni_and_cheese);
 		registry.registerAll(rice_cereal);
 		registry.registerAll(popcorn);
+		//registry.registerAll(fish_n_chips);
 		//traditional food
 		registry.registerAll(spaghetti);
 		registry.registerAll(enchilada);
@@ -267,6 +286,7 @@ public class ItemListxlfoodmod {
 		registry.registerAll(taco);
 		registry.registerAll(burrito);
 		registry.registerAll(kebab);
+		//registry.registerAll(french_fries);
 		//sandwiches
 		registry.registerAll(chicken_sandwich);
 		registry.registerAll(blt_sandwich);
@@ -334,7 +354,7 @@ public class ItemListxlfoodmod {
 		registry.registerAll(tomato_sauce);
 		registry.registerAll(hot_sauce);
 		registry.registerAll(chocolate_syrup);
-		registry.registerAll(vanilla_extract);
+		//registry.registerAll(vanilla_extract);
 		registry.registerAll(vanilla_cream);
 		//drinks
 		registry.registerAll(empty_can);
@@ -377,6 +397,7 @@ public class ItemListxlfoodmod {
 		strawberry_seeds.registerItemModel();
 		strawberry.registerItemModel();
 		orange.registerItemModel();
+		//poison_apple.registerItemModel();
 		//other foods
 		salt.registerItemModel();
 		dough.registerItemModel();
@@ -399,6 +420,7 @@ public class ItemListxlfoodmod {
 		rice_cereal.registerItemModel();
 		popcorn.registerItemModel();
 		macaroni_and_cheese.registerItemModel();
+		//fish_n_chips.registerItemModel();
 		//traditional food
 		spaghetti.registerItemModel();
 		enchilada.registerItemModel();
@@ -429,6 +451,7 @@ public class ItemListxlfoodmod {
 		taco.registerItemModel();
 		burrito.registerItemModel();
 		kebab.registerItemModel();
+		//french_fries.registerItemModel();
 		//sandwiches
 		chicken_sandwich.registerItemModel();
 		blt_sandwich.registerItemModel();
@@ -495,7 +518,7 @@ public class ItemListxlfoodmod {
 		tomato_sauce.registerItemModel();
 		hot_sauce.registerItemModel();
 		chocolate_syrup.registerItemModel();
-		vanilla_extract.registerItemModel();
+		//vanilla_extract.registerItemModel();
 		vanilla_cream.registerItemModel();
 		//drinks
 		empty_can.registerItemModel();
