@@ -194,7 +194,7 @@ superenergydrink6.tooltip=%1$sNight Vision III%2$s
 superenergydrink7.tooltip=%1$sInvisibility III%2$s
 superenergydrink8.tooltip=%1$sStrength III (3:00)%2$s
 
-xlfoodmod.config.title=XL Food Mod Legacy Config
+xlfoodmod.config.title=XL Food Legacy Config
 
 xlfoodmod.general.rocksaltgeneration=Rock Salt Generation Settings
 xlfoodmod.general.rocksaltgeneration.tooltip=Edit Rock Salt Generation Settings
