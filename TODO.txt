@@ -1,0 +1,54 @@
+Foods to add:
+
+- Smores (needs everything)
+- Beans and Baked Beans Can (needs bean plant and item textures)
+- Holiday foods?
+- More corn related foods
+- More strawberry related foods
+- Backport lemons, pineapples and their respective food items (not a priority)
+- Carrot Cake (needs textures)
+- Cheeseballs (needs textures)
+- Chocolate Milk
+- Dough Block: For storage
+- Kit Kat (needs textures and a recipe)
+- More Pizzas, meat, fish, pineapple
+- Mousse au chocolat (chocolate mousse)
+- Nachos (with cheese sauce)
+- Omelette (needs textures)
+- Peanut butter and jelly sandwich (needs textures)
+- Tiramisu (needs textures)
+- Add triple ice cream sandwich that combines all three ice cream balls
+DDD     D = dough
+CVS     C = Chocolate ice cream
+DDD     V = Vanilla ice cream
+        S = Strawberry ice cream
+
+To Do
+
+- Add configs to turn off extra squid drops
+- Add configs to turn off Explosive Cake Explosions
+- Give the Poison Apple a chat message upon consumption
+- Edit all sauce bottle textures to remove the bottle parts
+- Give explosive cake a custom death message "player was played a cruel prank"
+- Add a recipe to smelt water buckets into salt, see Smeltingxlfoodmod
+- Add dimension blacklists for vanilla flower and grass generation
+- Add salt ore block to the correct ore dict
+- Adjust sausage recipe
+- Bring back "Supercharged for 3:00 minutes :)" chat message when drinking a super energy drink
+- Fix cakes and pizza stacking to 64
+- Make orange sapling work as furnace fuel
+- Make orange saplings act as berry bushes instead of crops
+- Make water cups fill or be filled by cauldrons
+
+Bugs:
+
+- Consuming stackable food that returns an item (bowls, water cups and buckets of chicken) while having a full inventory (minus the off-hand) will not return said item, see BucketOfFriedChicken.java, Bowl.java and CupWater.java
+- People updating from regular XLFood get a missing items error
+
+To consider:
+
+- Make buckets of chicken and water cups only stack to 1?
+- Add orange trees proper?
+- Bring back seed shop block?
+- Make custom grass block texture get tinted based on biome color?
+- Rename oreos and twinkies into chocolate and vanilla cookies respectively?

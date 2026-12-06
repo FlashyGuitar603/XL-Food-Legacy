@@ -1,0 +1,208 @@
+Legacy 1.9.2-1 for 1.12.2
+New
+- Added alternative more efficient recipes that take flour from other mods instead of wheat
+- Added an alternative coffee recipe that takes any item part of the cropCoffee ore dict
+- Added Fish n' Chips with textures contributed by oskarzyca
+- Added French Fries with textures contributed by oskarzyca
+- Added Jaffas, Jaffa Cakes and Oranges with unused textures from Baked Goods
+- Added Poison Apple
+- Added Popcorn with textures contributed by oskarzyca
+- Backported newer Coffee, Coffee Mug and Cappuccino textures from version 2.2.1
+- Backported Strawberry Juice and Slushie, no Syrup because it's identical to juice in every way, both also now give a speed boost upon consumption
+- Backported sushi related items, seaweed can be crafted by smelting vanilla grass or any item part of the cropSeaweed ore dict when present
+- Both Grass and Vanilla Flowers can be bone mealed to duplicate them
+- Brought back Crispy Rice Cereals from Baked goods
+- Brought back Explosive Cakes from baked goods
+- Brought back Ice Cream Shakes as well as Water and Glass Cups from Baked Goods, Water Cups can also be used to quickly extinguish the player
+- Brought back Raw and Fried Calamari from Baked Goods, Raw Calamari can sometimes drop from squids
+- Brought back the Golden Apple Cake from Baked goods with it's Regeneration effect
+- If Thermal Expansion is installed both XL grass and Vanilla Flowers can be duplicated inside a Phytogenic Insolator, same goes for orange saplings with the Sapling Infuser augment
+- Meat related foods can now be used a wolf food
+
+Changes
+- Added all seeds to their appropriate ore dictionaries
+- Adjusted Pizza block collision to better match the model
+- Buffed the food stats of all pies, now they're not worse than just eating the ingredients raw
+- Changed all recipes to use the ore dictionary whenever possible instead of hardcoded ingredients
+- Changed Corn Bread recipe to better match the other two bread recipes
+- Gold Apple Pies now give the same potion effects as regular golden apples.
+- Hot Sauce is now edible and sets you on fire, spicy I know
+- Plant blocks no are longer shown in the creative inventory/JEI
+- Removed custom salad/soup Bowl for the sake of redundancy, has been replaced in all ways by the vanilla Wooden Bowl
+- Removed rice seeds for the sake of redundancy... rice is already a seed
+- Removed right click harvesting functionality for licensing reasons, use something like [SimpleHarvest](https://www.curseforge.com/minecraft/mc-mods/simpleharvest) instead for better compatibility
+- Sauce related items no longer return an empty bottle upon being used in crafting
+- The Nether Cake can now once again give the player fire resistance as it did in Baked Goods
+- Top and Bottom Buns have been merged into one item called Burger Buns
+- Vanilla Extract has been removed, now vanilla flowers must be mixed with sugar to create vanilla cream
+- Chocolate recipe is now cheaper
+
+Fixes
+- Fixed all cakes and pizza returning the vanilla cake when using the pick block key, also applies to Waila
+- Fixed Cappuccino recipe resulting in Coffee
+- Fixed Cucumber, Pepper, Strawberry and Tomato plants having a chance to drop multiple seeds when broken even when not fully ripe
+- Fixed Peppers and Seeds not being assigned to their respective ore dict
+- Fixed the south side of all cakes having an inverted texture
+
+1.9.2 for 1.12.2
+- Added Brazilian Portuguese translation - thanks to Focamacho
+
+1.9.1 for 1.12.2
+- Crops can now be planted on any farmland - fixes #17
+- Right click harvesting now works with vanilla crops and nether wart - closes #18
+- Changed food values for pies
+
+1.9.0 for 1.12.2
+- Added Rice Bread, Ham
+- Energy drink tooltips are now translatable
+- Sauce bottles now give empty bottles back after crafting with them
+- Reworked config file
+- Changed Grass drops to 20% for each seed
+- Changed the crafting output of Bowls from 2 to 6
+- Changed the recipe for Baguette
+- Changed the texture of Caramel Apple, Crouton, Chocolate, Burrito, Tomato Sauce, Hot Sauce
+
+1.8.1 for 1.12.2
+- Added right click harvesting (disabled by default, can be turned on in the config)
+- Added more items to the ore dictionary
+- fr_fr.lang improvements
+
+1.8.0 for 1.12.2
+- Added Grilled Cheese Sandwich, Breakfast Sandwich, Sausage Roll, Bourbon Biscuit
+- Added support for Biomes 'o Plenty farmland
+- Added crops to ore dictionary
+- Added Russian translation - thanks to kellixon & Pa4ok
+
+1.7.1 for 1.12.2
+- Added colored tooltips for Energy Drinks
+- Changed hunger values for Cakes
+- Reduced the number of drops for Grass
+- Various fixes and improvements
+
+1.7.0 for 1.12.2
+- Added Macaroni and Cheese, Beef Jerky, Jambon-Beurre, Vanilla Donut
+- Changed the texture of Cucumber
+- Jumping on crops will now destroy them
+- You can now get experience from smelting or breaking Rock Salt
+
+1.6.0 for 1.12.2
+- Fixed abnormal saturation values
+- Added Chicken Sandwich, BLT Sandwich
+- Added Ice Cream Sandwich
+
+1.5.0 for 1.12.2
+- Added Enchilada, Kebab
+- Added Chicken Soup, Beef Stew
+- Added Vanilla Cupcake
+- Added Caramel Apple
+
+1.4.0 for 1.12.2
+- Added Potato Bread, Baguette
+- Added Spaghetti, Lasagne
+- Added Cucumber Soup, Tomato Soup, Vegetable Soup
+- Added Tomato Sauce
+- Added French translation - thanks to geogeooo59
+- Renamed Salad Bowl to Bowl
+
+1.3.0 for 1.12.2
+- Added Pumpkin Cake
+- Added Paper Cup, Strawberry Cupcake, Oreo Cupcake, Chocolate Cupcake - thanks to Igrek for paper cup texture
+
+1.2.0 for 1.11.2
+- Added Onion Salad
+- Added Onion Rings, Pumpkin Stew - thanks to Igrek for the textures
+
+1.1.0 for 1.11.2
+- Added Onion (plant)
+- Changed the texture of Twinkie, Cucumber
+- Changed the recipe for Chicken Salad, Taco
+- When you eat any Salad you now get a Salad Bowl back
+- Reduced the Nausea effect on Bear from 30 to 15 seconds
+- Readded GUI Config (please delete your config file before updating to version 1.1.0)
+- Fixed crash when using the mod with Biomes O' Plenty - closes #8 and #9
+
+1.0.1 for 1.11.2
+- Fixed cascading world gen lag - closes #7
+- Reduced amount of Vanilla Flowers that generate in the world
+- Reduced the frequency and amount of Rock Salt
+- Grass and Vanilla Flowers can now be disabled separately in the config file
+
+1.0.0 for 1.11.2
+- Added Lettuce (plant)
+- Added Chickenburger, Chocolate, Twinkie
+- Added Salad Bowl, Garden Salad, Chicken Salad, Caesar Salad, Taco Salad
+- Changed the texture of Hamburger, Cheeseburger
+- Changed the recipe for Chocolate Pie, Brownie
+- Changed the frequency of Grass drops from 50% to 35%
+- Small fixes in localization
+
+0.7.1 for 1.8.9, 1.9.4, 1.10.2
+- Added Salty Chips
+- Changed the texture for Strawberry Icecream, Strawberry Icecream Ball, Burrito, Taco, Hamburger, Chocolate Donut, Cappuccino
+- Changed the recipe for Cheeseburger
+- Potion effect tooltips are now displayed on foods that have it - closes #5
+
+0.7.0 for 1.8.9, 1.9.4, 1.10.2
+- Added Strawberry Cake
+- Strawberry Pie
+- Tortilla
+- Burrito
+- Cappuccino
+- Changed the recipe for Taco
+
+0.6.0 for 1.8.9, 1.9.4, 1.10.2
+- Added Strawberry Plant
+- Strawberry Seeds
+- Strawberry
+- Strawberry Icecream Ball
+- Strawberry Icecream
+- Food rebalance
+- Fixed #4
+
+0.5.0 for 1.8.9, 1.9.4, 1.10.2
+- Added Cheese Cake
+- Pizza
+- Slice of Pizza
+- Bucket of Fried Chicken
+- Coffee Cup
+- Coffee - thanks to Autoreload
+
+0.4.0 for 1.8.9, 1.9.4, 1.10.2
+- Added Salt to the OreDictionary - thanks to Mohron - see #2 for more information
+- Chocolate Cake
+- Oreo Cake
+- Nether Cake
+- Chocolate Donut
+- Tweaked the texture of some items
+
+0.3.0 for 1.8.9, 1.9.4, 1.10.2
+- Added a config file to disable the world generation of Rock Salt, Grass & Vanilla Flowers
+- Brownie
+- Waffle
+- Donut
+- Sugar Donut
+
+0.2.1 for 1.8.9, 1.9.4, 1.10.2
+- Changed the recipe for the Glass Mug
+- Fixed "Update checker" not working correctly
+
+0.2.0 for 1.8.9, 1.9.4, 1.10.2
+- Added Tomato Plant, Tomato & Tomato Seeds
+- Rock Salt
+- Fried Egg
+- Pancake
+- Taco
+- Chips
+- Spicy Chips
+- Crescent Roll
+- Tweaked the texture of Hamburger
+- Renamed Pickle to Cucumber - thanks to Starcatcher107459 for pointing this out
+
+0.1.1 for 1.8.9, 1.9.4, 1.10.2
+- Added Pie Shell recipe
+- Beer recipe - thanks to scigeotech
+- Recipe for converting Rice, Pepper, Corn & Pickle into seeds
+- Added "update.json" (experimental)
+
+0.1.0 for 1.8.9, 1.9.4, 1.10.2
+- Initial Beta release
