@@ -1,19 +1,17 @@
 {
-	"type": "minecraft:crafting_shaped",
-	"pattern": [
-		"CCC",
-		"CDC",
-		"CCC"
-	],
-	"key": {
-		"C": {
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
 			"item": "xlfoodmod:chocolate_syrup"
 		},
-        "D": {
+		{
+			"item": "xlfoodmod:chocolate_syrup"
+		},
+		{
 			"item": "minecraft:dye",
-            "data": 3
+			"data": 3
 		}
-	},
+	],
 	"result": {
 		"item": "xlfoodmod:chocolate"
 	}
