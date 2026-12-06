@@ -30,7 +30,7 @@ repositories {
 
 version = "1.12.2-1.9.2-1"
 group = "mariot7.xlfoodmod" // http://maven.apache.org/guides/mini/guide-naming-conventions.html
-archivesBaseName = "XL-Food-Mod-Legacy"
+archivesBaseName = "XL-Food-Legacy"
 
 sourceCompatibility = targetCompatibility = '1.8' // Need this here so eclipse task generates correctly.
 compileJava {
