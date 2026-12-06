@@ -27,7 +27,7 @@ import net.minecraftforge.fml.common.registry.GameRegistry;
 
 import static net.minecraft.util.datafix.FixTypes.*;
 
-@Mod(modid = Reference.MOD_ID, name = Reference.MOD_NAME, version = Reference.VERSION, updateJSON = Reference.updateJSON)
+@Mod(modid = Reference.MOD_ID, name = Reference.MOD_NAME, version = Reference.VERSION/*, updateJSON = Reference.updateJSON*/)
 public class Main {
 
 	@SidedProxy(clientSide = Reference.CLIENT_PROXY_CLASS, serverSide = Reference.SERVER_PROXY_CLASS)
