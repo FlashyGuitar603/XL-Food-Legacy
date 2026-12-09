@@ -1,0 +1,29 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"   ",
+		"OGP",
+		" B "
+	],
+	"key": {
+		"O": {
+			"type": "forge:ore_dict",
+            "ore": "cropTomato"
+		},
+        "G": {
+			"type": "forge:ore_dict",
+            "ore": "foodGroundbeef"
+		},
+	    "P": {
+			"type": "forge:ore_dict",
+            "ore": "cropCucumber"
+		},
+	    "B": {
+			"item": "galacticraft:food:5",
+			"data": 5
+		}
+	},
+	"result": {
+		"item": "xlfoodmod:hamburger"
+	}
+}

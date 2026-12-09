@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"   ",
+		"HCL",
+		" B "
+	],
+	"key": {
+		"H": {
+			"item": "xlfoodmod:hot_sauce"
+		},
+        "C": {
+			"item": "minecraft:cooked_chicken"
+		},
+	    "L": {
+			"type": "forge:ore_dict",
+            "ore": "cropLettuce"
+		},
+	    "B": {
+			"item": "galacticraft:food:5",
+			"data": 5
+		}
+	},
+	"result": {
+		"item": "xlfoodmod:chickenburger"
+	}
+}

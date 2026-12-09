@@ -1,0 +1,29 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"   ",
+		"CGP",
+		" B "
+	],
+	"key": {
+		"P": {
+			"type": "forge:ore_dict",
+            "ore": "cropCucumber"
+		},
+         "G": {
+			"type": "forge:ore_dict",
+            "ore": "foodGroundbeef"
+		},
+	    "C": {
+			"type": "forge:ore_dict",
+            "ore": "foodCheese"
+		},
+	    "B": {
+			"item": "galacticraft:food:5",
+			"data": 5
+		}
+	},
+	"result": {
+		"item": "xlfoodmod:cheeseburger"
+	}
+}
