@@ -28,7 +28,7 @@ repositories {
     }
 }
 
-version = "1.12.2-1.9.2-1"
+version = "1.12.2-1.9.2-2"
 group = "mariot7.xlfoodmod" // http://maven.apache.org/guides/mini/guide-naming-conventions.html
 archivesBaseName = "XL-Food-Legacy"
 
@@ -51,6 +51,7 @@ minecraft {
 }
 
 dependencies {
+    compileOnly("net.sengir.forestry:forestry_1.12.2:5.8.2.422") { transitive = false }
     compileOnly "codechicken:CodeChickenLib:1.12.2-3.2.2.354:universal"
     compileOnly "cofh:RedstoneFlux:1.12-2.1.0.7:universal"
     compileOnly "cofh:CoFHWorld:1.12.2-1.3.0.6:universal"
