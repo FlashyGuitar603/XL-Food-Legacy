@@ -1,42 +1,23 @@
 package mariot7.xlfoodmod.blocks;
 
-import mariot7.xlfoodmod.init.ItemListxlfoodmod;
-import net.minecraft.block.BlockCrops;
-import net.minecraft.block.BlockFarmland;
-import net.minecraft.block.state.IBlockState;
 import net.minecraft.item.Item;
-import net.minecraft.util.EnumFacing;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.world.World;
 
-public class Onion extends BlockCrops {
+import static mariot7.xlfoodmod.init.ItemListxlfoodmod.*;
 
-	protected String name;
+public class Onion extends Crops {
 
 	public Onion(String name) {
-		this.name = name;
-		setUnlocalizedName(name);
-		setRegistryName(name);
+        super(name);
+        this.name = name;
 	}
 
+	@Override
 	public Item getSeed() {
-		return ItemListxlfoodmod.onion;
+		return onion;
 	}
 
+	@Override
 	public Item getCrop() {
-		return ItemListxlfoodmod.onion;
+		return onion;
 	}
-
-	@Override
-	protected boolean canSustainBush(IBlockState state)
-    {
-        return state.getBlock() instanceof BlockFarmland;
-    }
-
-	@Override
-	public boolean canBlockStay(World worldIn, BlockPos pos, IBlockState state)
-    {
-        IBlockState soil = worldIn.getBlockState(pos.down());
-        return (worldIn.getLight(pos) >= 8 || worldIn.canSeeSky(pos)) && soil.getBlock().canSustainPlant(soil, worldIn, pos.down(), EnumFacing.UP, this);
-    }
 }
