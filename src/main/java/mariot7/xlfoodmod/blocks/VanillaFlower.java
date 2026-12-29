@@ -30,21 +30,6 @@ public class VanillaFlower extends BlockBush implements IGrowable {
 		setRegistryName(name);
 	}
 
-    public boolean isFullCube()
-    {
-        return false;
-    }
-
-    public boolean isOpaqueCube()
-    {
-        return false;
-    }
-
-    public boolean shouldSideBeRendered()
-    {
-    	return false;
-    }
-
     public void registerItemModel(Item itemBlock) {
 		Main.proxy.registerItemRenderer(itemBlock, 0, name);
 	}
